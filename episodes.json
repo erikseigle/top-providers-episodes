@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-09T18:32:16.917Z",
+ "fetchedAt": "2026-12-09T20:08:47.173Z",
  "count": 60,
  "episodes": [
   {
@@ -11,7 +11,8 @@
    "p": "Primera Wellness & Functional Medicine",
    "c": "San Antonio",
    "t": "Ana Primera-Lloyd, Clinical Nutritionist | Bloating, Always Tired & Real Nutrition Advice",
-   "u": "20:07"
+   "u": "20:07",
+   "i": "https://topproviders.com/__l5e/assets-v1/6cd7fffd-ef2c-4949-9edf-c6fbb3d5309d/ana-primera-lloyd-split.jpg"
   },
   {
    "s": "ep80-martin-opoku-gyamfi",
@@ -22,7 +23,8 @@
    "p": "ProNatural Wellness Group",
    "c": "Berlin",
    "t": "Dr. Martin Opoku Gyamfi, Naturopathic Doctor | Blood Sugar, Heartburn & Family History",
-   "u": "19:56"
+   "u": "19:56",
+   "i": "https://topproviders.com/__l5e/assets-v1/b2b5c175-9b9c-49ae-afac-1538dc023fdc/martin-opoku-gyamfi-split.jpg"
   },
   {
    "s": "ep79-nick-giesler",
@@ -33,7 +35,8 @@
    "p": "Giesler Dental",
    "c": "Jasper",
    "t": "Dr. Nick Giesler, Family Dentist | Putting Off the Dentist, Nervous Patients & Dentures",
-   "u": "18:01"
+   "u": "18:01",
+   "i": "https://topproviders.com/__l5e/assets-v1/658186cd-c4e2-43e7-95b5-e7a9f19123dc/nick-giesler-split.jpg"
   },
   {
    "s": "ep78-ranita-kirshon",
@@ -44,7 +47,8 @@
    "p": "Aesthetique Med Spa",
    "c": "Naples",
    "t": "Ranita Kirshon, Licensed Esthetician | Skin After 40, Menopause & Inside-Out Skin Care",
-   "u": "8:18"
+   "u": "8:18",
+   "i": "https://topproviders.com/__l5e/assets-v1/843820e7-4c03-47b9-ac46-43637a72a95f/ranita-kirshon-split.jpg"
   },
   {
    "s": "ep77-audrey-forka",
@@ -55,7 +59,8 @@
    "p": "Norkris Services",
    "c": "Havre de Grace",
    "t": "Dr. Audrey Forka, PMHNP | Rough Patch or Something More? Medication Worries, Teens & Your First Visit",
-   "u": "13:53"
+   "u": "13:53",
+   "i": "https://topproviders.com/__l5e/assets-v1/03dbe8a1-a04b-42dc-a740-cee944be6854/audrey-forka-split.jpg"
   },
   {
    "s": "ep73-warran-grajalez",
@@ -66,7 +71,8 @@
    "p": "The Wellness Way Jupiter",
    "c": "Jupiter",
    "t": "Dr. Warran Grajalez, DC | Your First Chiropractic Visit, Tech Neck & Functional Health in Plain English",
-   "u": "15:13"
+   "u": "15:13",
+   "i": "https://topproviders.com/__l5e/assets-v1/a253b395-30c6-41b1-b9ad-65c4a5784870/warran-grajalez-split.jpg"
   },
   {
    "s": "ep76-eric-hansen",
@@ -77,7 +83,8 @@
    "p": "A Caring Vet",
    "c": "Lindon",
    "t": "Dr. Eric Hansen, DVM | Pet Emergencies, Hidden Pain, Dental Care & the Pet Food Myth",
-   "u": "18:36"
+   "u": "18:36",
+   "i": "https://topproviders.com/__l5e/assets-v1/fb59b8e5-074b-483f-9ac5-ea5a42fd64ca/eric-hansen-split.jpg"
   },
   {
    "s": "ep72-igor-gongalskyy",
@@ -88,7 +95,8 @@
    "p": "GMG Health and Wellness",
    "c": "Mississauga",
    "t": "Dr. Igor Gongalskyy, DC | Desk Neck, That Cracking Sound & When NOT to See a Chiropractor",
-   "u": "14:25"
+   "u": "14:25",
+   "i": "https://topproviders.com/__l5e/assets-v1/ecf20fe6-6e62-41a2-9e7c-e953d269b818/igor-gongalskyy-split.jpg"
   },
   {
    "s": "ep71-erica-bindrim",
@@ -99,7 +107,8 @@
    "p": "Warrenton Mind and Body Clinic",
    "c": "Warrenton",
    "t": "Erica Bindrim, PMHNP | Rough Patch or Time to Get Help? Teens, Adult ADHD & Your First Visit",
-   "u": "21:15"
+   "u": "21:15",
+   "i": "https://topproviders.com/__l5e/assets-v1/1dbf81fd-9178-45b9-9aa7-b20e846a3b0c/erica-bindrim-split.jpg"
   },
   {
    "s": "ep74-kristie-nguyen",
@@ -110,7 +119,8 @@
    "p": "Dr. Kristie Nguyen PLLC",
    "c": "Winter Park",
    "t": "Dr. Kristie Nguyen, OD | Dry Eyes, Kids' Nearsightedness & What a Good Eye Exam Includes",
-   "u": "9:58"
+   "u": "9:58",
+   "i": "https://topproviders.com/__l5e/assets-v1/f08c1ea6-6ff7-4d90-87ea-726fc8464ebb/kristie-nguyen-split.jpg"
   },
   {
    "s": "ep65-kevin-keyes",
@@ -121,7 +131,8 @@
    "p": "Woodlands Family Chiropractic",
    "c": "The Woodlands",
    "t": "Dr. Kevin Keyes, DC | Choosing a Chiropractor, X-Rays, Headaches & Neck Pain",
-   "u": "17:40"
+   "u": "17:40",
+   "i": "https://topproviders.com/__l5e/assets-v1/e1542222-4a42-41e6-afcf-9113fd755e4a/kevin-keyes-split.jpg"
   },
   {
    "s": "ep60-megan-lawton",
@@ -132,7 +143,8 @@
    "p": "EDIT Aesthetics and Wellness",
    "c": "Scottsdale",
    "t": "Megan Lawton, RN | Botox vs. Filler, Natural-Looking Results & Your First Consultation",
-   "u": "14:01"
+   "u": "14:01",
+   "i": "https://topproviders.com/__l5e/assets-v1/2eee8fd0-0db6-42a5-a77c-d81226f53e44/megan-lawton-split.jpg"
   },
   {
    "s": "ep70-craig-gruber",
@@ -143,7 +155,8 @@
    "p": "Discover Integrated Health",
    "c": "Kennesaw",
    "t": "Dr. Craig Gruber, DC | Pain After a Car Accident, Whiplash & Your First Chiropractic Visit",
-   "u": "14:52"
+   "u": "14:52",
+   "i": "https://topproviders.com/__l5e/assets-v1/24e53d92-48a8-49bd-9f4f-e5d32b7f3f99/craig-gruber-split.jpg"
   },
   {
    "s": "ep75-guerda-johnson",
@@ -154,7 +167,8 @@
    "p": "Smart Choice Medical Clinic",
    "c": "Tyler",
    "t": "Guerda Johnson, APRN, FNP-C | Unrushed Primary Care, Hormones & Weight in Tyler, TX",
-   "u": "17:05"
+   "u": "17:05",
+   "i": "https://topproviders.com/__l5e/assets-v1/9eeb3c54-901a-4cec-94b3-b90ba3699492/guerda-johnson-split.jpg"
   },
   {
    "s": "ep69-jeff-boyajian",
@@ -165,7 +179,8 @@
    "p": "Seabright Family Chiropractic",
    "c": "Capitola",
    "t": "Dr. Jeff Boyajian, DC | Gentle Chiropractic, Your First Visit & Desk-Day Back Tips",
-   "u": "17:40"
+   "u": "17:40",
+   "i": "https://topproviders.com/__l5e/assets-v1/1fdbc150-dd30-484e-8b8f-cb0484575a05/jeff-boyajian-split.jpg"
   },
   {
    "s": "ep68-marylene-vitiello",
@@ -176,7 +191,8 @@
    "p": "Tooth Fairy World",
    "c": "Chicago",
    "t": "Dr. Marylene Vitiello, DDS | Your Child's First Dental Visit, Baby Teeth & Nervous Kids",
-   "u": "13:55"
+   "u": "13:55",
+   "i": "https://topproviders.com/__l5e/assets-v1/bfcd632f-1927-477d-92b5-932ce7e13e88/marylene-vitiello-split.jpg"
   },
   {
    "s": "ep67-varsha-rathod",
@@ -187,7 +203,8 @@
    "p": "FAIM - Functional and Integrative Medicine",
    "c": "Casselberry",
    "t": "Dr. Varsha Rathod, MD | Normal Labs but Still Exhausted? Functional Medicine, Explained",
-   "u": "11:10"
+   "u": "11:10",
+   "i": "https://topproviders.com/__l5e/assets-v1/fc6e590f-4893-48f5-b4af-ccac7cd47c43/varsha-rathod-split.jpg"
   },
   {
    "s": "ep61-brianna-rhue",
@@ -198,7 +215,8 @@
    "p": "West Broward Eyecare Associates",
    "c": "Tamarac",
    "t": "Dr. Brianna Rhue, OD | Kids' Glasses, Myopia Management & What to Ask at an Eye Exam",
-   "u": "15:17"
+   "u": "15:17",
+   "i": "https://topproviders.com/__l5e/assets-v1/5e36c244-7a62-4560-9da8-e52ddb214283/brianna-rhue-split.jpg"
   },
   {
    "s": "ep64-kevin-zelaya",
@@ -209,7 +227,8 @@
    "p": "New Wave Chiropractic",
    "c": "Bunnell",
    "t": "Dr. Kevin Zelaya, DC | Gentle Chiropractic for Babies, Pregnancy & New Moms",
-   "u": "16:02"
+   "u": "16:02",
+   "i": "https://topproviders.com/__l5e/assets-v1/c4cb805c-134d-4c20-9a4d-8232003db65c/kevin-zelaya-split.jpg"
   },
   {
    "s": "ep62-david-dalton",
@@ -220,7 +239,8 @@
    "p": "The Country Doc Shop",
    "c": "Cedar City",
    "t": "Dr. David Dalton, DO | Family Medicine, Hands-On Care & When Back Pain Can't Wait",
-   "u": "9:45"
+   "u": "9:45",
+   "i": "https://topproviders.com/__l5e/assets-v1/71cadb75-99e7-479d-acab-71fe46d413ce/david-dalton-split.jpg"
   },
   {
    "s": "ep50-nicole-anzalone",
@@ -231,7 +251,8 @@
    "p": "Syracuse Hearing Solutions",
    "c": "Camillus",
    "t": "Dr. Nicole Anzalone, Audiologist | Hearing Tests, Early Signs & Ringing in Your Ears",
-   "u": "15:08"
+   "u": "15:08",
+   "i": "https://topproviders.com/__l5e/assets-v1/86f8ee89-f836-4852-ad6e-1c455180fca1/nicole-anzalone-split.jpg"
   },
   {
    "s": "ep49-ryan-trevino",
@@ -242,7 +263,8 @@
    "p": "Trevino Dental Group",
    "c": "Sugar Land",
    "t": "Dr. Ryan Trevino, Dentist | Your First Visit, Crowns & Gentle Dental Care",
-   "u": "11:50"
+   "u": "11:50",
+   "i": "https://topproviders.com/__l5e/assets-v1/8eecd5e2-948c-4ec5-9176-72fa879de9a3/ryan-trevino-split.jpg"
   },
   {
    "s": "ep39-heidi-kao",
@@ -253,7 +275,8 @@
    "p": "Integrative Wellness Center",
    "c": "Oakland",
    "t": "Dr. Heidi Kao, Licensed Acupuncturist | Acupuncture, Fertility & What to Expect",
-   "u": "9:44"
+   "u": "9:44",
+   "i": "https://topproviders.com/__l5e/assets-v1/c24bef7d-b21d-4251-9619-f9bd9eb43b28/heidi-kao-split.jpg"
   },
   {
    "s": "ep48-bob-ross-pavlik",
@@ -264,7 +287,8 @@
    "p": "Brookway Hearing Center",
    "c": "Strongsville",
    "t": "Bob & Ross Pavlik, Hearing Instrument Specialists | Early Signs & Protecting Your Hearing",
-   "u": "19:15"
+   "u": "19:15",
+   "i": "https://topproviders.com/__l5e/assets-v1/b8e5dd53-b763-489a-92dd-684210e3277a/pavlik-split.jpg"
   },
   {
    "s": "ep46-chad-blaker",
@@ -275,7 +299,8 @@
    "p": "Blaker Integrative Chiropractic",
    "c": "Towson",
    "t": "Dr. Chad Blaker, Chiropractor | Gentle Adjusting, Soft Tissue & What to Expect",
-   "u": "14:09"
+   "u": "14:09",
+   "i": "https://topproviders.com/__l5e/assets-v1/af9db88d-c010-4b23-94f9-8eb35c39fb58/chad-blaker-split.jpg"
   },
   {
    "s": "ep45-jason-yoder",
@@ -286,7 +311,8 @@
    "p": "Palmetto Chiropractic Center",
    "c": "Lexington",
    "t": "Dr. Jason Yoder, Chiropractor | First Visit, The Pop & When to See a Medical Doctor",
-   "u": "13:44"
+   "u": "13:44",
+   "i": "https://topproviders.com/__l5e/assets-v1/80b04891-bd6b-4c6c-b1f4-d0a19fa3a0c4/jason-yoder-split.jpg"
   },
   {
    "s": "ep43-ryan-roenigk",
@@ -297,7 +323,8 @@
    "p": "Return 2 Physical Therapy",
    "c": "Fort Worth",
    "t": "Ryan Roenigk, Physical Therapist & Athletic Trainer | Hurt Working Out? When to Rest vs. Move",
-   "u": "20:35"
+   "u": "20:35",
+   "i": "https://topproviders.com/__l5e/assets-v1/f94d1ba3-0e3c-489c-91b5-543e1e286ee9/ryan-roenigk-split.jpg"
   },
   {
    "s": "ep41-nathaniel-thise",
@@ -308,7 +335,8 @@
    "p": "Muscle Activation of Arizona",
    "c": "Scottsdale",
    "t": "Nate Thise, Muscle Activation Techniques Specialist | Why Is That Muscle So Tight?",
-   "u": "18:59"
+   "u": "18:59",
+   "i": "https://topproviders.com/__l5e/assets-v1/d5a77a54-cc5e-47de-95f0-c3be1e0499b7/nathaniel-thise-split-vB.jpg"
   },
   {
    "s": "ep40-alison-basak",
@@ -319,7 +347,8 @@
    "p": "Dermatology Healthcare Excellence",
    "c": "Lakewood",
    "t": "Dr. Alison Basak, Dermatologist & Mohs Surgeon | Which Skin Spots Are Worth a Visit?",
-   "u": "21:31"
+   "u": "21:31",
+   "i": "https://topproviders.com/__l5e/assets-v1/4f9ffd08-2cb8-4944-8e0c-466c7945710c/alison-basak-split.jpg"
   },
   {
    "s": "ep37-jason-stepkovitch",
@@ -330,7 +359,8 @@
    "p": "CNY Psychiatry",
    "c": "Marcellus",
    "t": "Dr. Jason Stepkovitch, Psychiatrist | When Antidepressants Haven't Helped",
-   "u": "15:54"
+   "u": "15:54",
+   "i": "https://topproviders.com/__l5e/assets-v1/73201855-3e91-42e7-9062-c02d716a7e6c/jason-stepkovitch-split.jpg"
   },
   {
    "s": "ep36-dawn-white",
@@ -341,7 +371,8 @@
    "p": "Rooted Wellness",
    "c": "Coshocton",
    "t": "Dawn White, CNP | Tired, Bloated and Told Your Labs Are Normal?",
-   "u": "9:43"
+   "u": "9:43",
+   "i": "https://topproviders.com/__l5e/assets-v1/9af26867-b480-4d61-8bce-1a709b5a161a/dawn-white-split.jpg"
   },
   {
    "s": "ep35-fred-woods",
@@ -352,7 +383,8 @@
    "p": "Back On Track Chiropractic",
    "c": "Olive Branch",
    "t": "Dr. Fred Woods, Chiropractor | Numbness in Your Feet? Disc Pain, Decompression & That Pop",
-   "u": "10:30"
+   "u": "10:30",
+   "i": "https://topproviders.com/__l5e/assets-v1/1ccd7de1-5e93-4912-a001-5af187823bc8/fred-woods-split.jpg"
   },
   {
    "s": "ep34-candace-mooney",
@@ -363,7 +395,8 @@
    "p": "Elegant Aesthetics",
    "c": "Riverside",
    "t": "Candace Mooney, RN, CNM | Natural Results at a Med Spa: What to Ask Before You Book",
-   "u": "12:22"
+   "u": "12:22",
+   "i": "https://topproviders.com/__l5e/assets-v1/8d31934c-ab7d-44b0-a61d-95f266c10a10/candace-mooney-split.jpg"
   },
   {
    "s": "ep33-marie-starling",
@@ -374,7 +407,8 @@
    "p": "The Healing Center Denver",
    "c": "Centennial",
    "t": "Dr. Marie Starling, Functional Medicine Practitioner | Labs Normal But You Still Feel Awful?",
-   "u": "9:39"
+   "u": "9:39",
+   "i": "https://topproviders.com/__l5e/assets-v1/944b67ba-7e1b-4bf8-9794-2e5d0d606565/marie-starling-split.jpg"
   },
   {
    "s": "ep32-blaine-guelde",
@@ -385,7 +419,8 @@
    "p": "Integrative Health & Healing",
    "c": "Orlando",
    "t": "Therapist, Psychiatrist or Psych NP? When to Get Mental Health Help | Blaine Guelde, APRN",
-   "u": "15:09"
+   "u": "15:09",
+   "i": "https://topproviders.com/__l5e/assets-v1/f45a04f8-0874-4047-b61e-58b25e356ff6/blaine-guelde-split.jpg"
   },
   {
    "s": "ep31-lau",
@@ -396,7 +431,8 @@
    "p": "Mid-Valley Dental Care",
    "c": "Northridge",
    "t": "What to Look For in a Dentist & Why Saving Your Teeth Matters | Drs. Casey, Terence & Kayla Lau, Dentists",
-   "u": "18:35"
+   "u": "18:35",
+   "i": "https://topproviders.com/__l5e/assets-v1/864660c5-a26b-4c94-bade-ee389b8bb297/lau-split.jpg"
   },
   {
    "s": "ep19-chetan-vaid",
@@ -407,7 +443,8 @@
    "p": "Greenwich Private Medicine",
    "c": "Cos Cob",
    "t": "How to Choose a Primary Care Doctor | Dr. Chetan Vaid, Internist",
-   "u": "14:14"
+   "u": "14:14",
+   "i": "https://topproviders.com/__l5e/assets-v1/117d9e56-cea4-45eb-82f6-2701c229dbab/chetan-vaid-split.jpg"
   },
   {
    "s": "ep27-sharif-alsabbagh",
@@ -418,7 +455,8 @@
    "p": "Saba Dental Centre",
    "c": "London",
    "t": "Scared of the Dentist? Sedation, Wisdom Teeth & Implants Explained | Dr. Sharif Alsabbagh, Dentist",
-   "u": "14:56"
+   "u": "14:56",
+   "i": "https://topproviders.com/__l5e/assets-v1/5eca337a-8d47-47c3-9831-9e841d987636/sharif-alsabbagh-split.jpg"
   },
   {
    "s": "ep28-christopher-fabricius",
@@ -429,7 +467,8 @@
    "p": "Living Medicine",
    "c": "Lehi",
    "t": "Why a First Visit With This Naturopathic Doctor Takes Six Hours | Dr. Christopher Fabricius, ND",
-   "u": "11:42"
+   "u": "11:42",
+   "i": "https://topproviders.com/__l5e/assets-v1/d0c0a57c-8b62-4f4c-ad87-e3284a955663/christopher-fabricius-split.jpg"
   },
   {
    "s": "ep30-laura-cayce",
@@ -440,7 +479,8 @@
    "p": "Pillar Health Co.",
    "c": "Champaign",
    "t": "How to Choose a Chiropractor | Dr. Laura Cayce, D.C.",
-   "u": "12:51"
+   "u": "12:51",
+   "i": "https://topproviders.com/__l5e/assets-v1/3203b7d1-7aca-4df5-9851-3bffb97ce702/laura-cayce-split.jpg"
   },
   {
    "s": "ep29-sandra-bouzaglou",
@@ -451,7 +491,8 @@
    "p": "The Center for Plastic Surgery and Med Spa",
    "c": "Lexington",
    "t": "How to Choose a Plastic Surgeon & What Awake Surgery Is Really Like | Sandra Bouzaglou, MD, FACS",
-   "u": "11:06"
+   "u": "11:06",
+   "i": "https://topproviders.com/__l5e/assets-v1/f88c76c8-647c-4b3e-846d-08119d062547/sandra-bouzaglou-split.jpg"
   },
   {
    "s": "ep20-kirpal-singh",
@@ -462,7 +503,8 @@
    "p": "North Indy Surgical",
    "c": "Indianapolis",
    "t": "Hernias, Gallbladder Attacks & Robotic Surgery: When to See a Surgeon | Kirpal Singh, MD, FACS",
-   "u": "11:21"
+   "u": "11:21",
+   "i": "https://topproviders.com/__l5e/assets-v1/852f76e3-6c78-4036-93b9-6e6a54429831/kirpal-singh-split.jpg"
   },
   {
    "s": "ep22-julia-buchkina",
@@ -473,7 +515,8 @@
    "p": "Upstream Functional Medicine",
    "c": "Iowa City",
    "t": "What Functional Medicine Really Is & What Happens at Your First Visit",
-   "u": "16:16"
+   "u": "16:16",
+   "i": "https://topproviders.com/__l5e/assets-v1/c898f946-0fee-48a1-8ee6-95fa518b376b/julia-buchkina-split.jpg"
   },
   {
    "s": "ep08-matt-bindewald",
@@ -484,7 +527,8 @@
    "p": "San Antonio Plastic Surgery Center",
    "c": "San Antonio",
    "t": "Loose Skin After Weight Loss, Tummy Tuck vs. Panniculectomy & Implant Myths | Dr. Matt Bindewald, MD, FACS",
-   "u": "17:52"
+   "u": "17:52",
+   "i": "https://topproviders.com/__l5e/assets-v1/e15dd204-fed5-4cfa-9981-13890081a1e3/matt-bindewald-split.jpg"
   },
   {
    "s": "ep18-luciana-andrus",
@@ -495,7 +539,8 @@
    "p": "Just For You Bodywork & Massage",
    "c": "San Francisco",
    "t": "Lymphatic Drainage After Surgery: Warning Signs, Healing Timelines & What Your First Session Is Like",
-   "u": "9:31"
+   "u": "9:31",
+   "i": "https://topproviders.com/__l5e/assets-v1/35e01445-89ec-4f40-a048-5160d8907cfd/ep18-thumb.jpg"
   },
   {
    "s": "ep17-sonya-johnson",
@@ -506,7 +551,8 @@
    "p": "Dermatology Associates, PC",
    "c": "Indianapolis",
    "t": "What to Look for in a Dermatologist: Dark Spots, Hair Loss & Adult Acne",
-   "u": "13:43"
+   "u": "13:43",
+   "i": "https://topproviders.com/__l5e/assets-v1/9ad6f237-bdce-48ea-a10c-1bc62babb3cb/ep17-thumb.jpg"
   },
   {
    "s": "ep16-eric-pifer",
@@ -517,7 +563,8 @@
    "p": "LifeLab Concierge Medicine",
    "c": "San Francisco",
    "t": "What to Look for in a Doctor After 65, Staying Strong & Sleeping Better",
-   "u": "12:55"
+   "u": "12:55",
+   "i": "https://topproviders.com/__l5e/assets-v1/384d3899-9a26-4ebc-9d8a-0e7fc755954a/ep16-thumb.jpg"
   },
   {
    "s": "ep07-john-moore",
@@ -528,7 +575,8 @@
    "p": "AmeriHealth Chiropractic & Wellness",
    "c": "Lewis Center",
    "t": "Tech Neck, Car Accidents & What Your Feet Have to Do With Back Pain",
-   "u": "16:20"
+   "u": "16:20",
+   "i": "https://topproviders.com/__l5e/assets-v1/184f9506-5dc9-4dec-81e2-831e9c5505fe/ep07-thumb.jpg"
   },
   {
    "s": "ep15-edward-neill",
@@ -539,7 +587,8 @@
    "p": "Texas Body Clinic",
    "c": "Carrollton",
    "t": "What to Look for in a Chiropractor, Desk Posture & Dry Needling",
-   "u": "15:40"
+   "u": "15:40",
+   "i": "https://topproviders.com/__l5e/assets-v1/876d3eb5-e749-466f-a0d7-99cb0b97fcfa/ep15-split.jpg"
   },
   {
    "s": "ep13-john-reinisch",
@@ -550,7 +599,8 @@
    "p": "Reinisch Plastic Surgery",
    "c": "Beverly Hills",
    "t": "Microtia & Ear Reconstruction: What Parents Should Know",
-   "u": "12:44"
+   "u": "12:44",
+   "i": "https://topproviders.com/__l5e/assets-v1/92378f57-9bb8-4d73-9bcb-cf8b63424c6c/ep13-split.jpg"
   },
   {
    "s": "ep12-shirley-gutkowski",
@@ -561,7 +611,8 @@
    "p": "Primal Air",
    "c": "Sun Prairie",
    "t": "Mouth Breathing, Snoring & Thumb-Sucking: What Parents Should Know",
-   "u": "14:14"
+   "u": "14:14",
+   "i": "https://topproviders.com/__l5e/assets-v1/b13364d9-a4cf-4281-8a2c-132fde6e6756/ep12-split.jpg"
   },
   {
    "s": "ep11-melissa-muller",
@@ -572,7 +623,8 @@
    "p": "Mirrored Image Beauty & Wellness",
    "c": "Oconomowoc",
    "t": "What to Know Before Laser Hair Removal & One Habit for Better Skin",
-   "u": "8:59"
+   "u": "8:59",
+   "i": "https://topproviders.com/__l5e/assets-v1/96336ccf-1ecf-41f4-820c-55e83e322cab/ep11-split.jpg"
   },
   {
    "s": "ep10-clark-beck",
@@ -583,7 +635,8 @@
    "p": "To The Point Physical Therapy",
    "c": "Centerville",
    "t": "Stuck Neck, Back Pain & Dry Needling: What a Physical Therapist Wants You to Know",
-   "u": "12:34"
+   "u": "12:34",
+   "i": "https://topproviders.com/__l5e/assets-v1/0e0cf60e-e4af-490f-8bfc-cd68f5457ab1/ep10-split.jpg"
   },
   {
    "s": "ep02-erin-sweeney",
@@ -594,7 +647,8 @@
    "p": "Erin Sweeney DDS",
    "c": "Williamsville",
    "t": "Scared of the Dentist? What to Look For & How to Fix a Chipped Tooth",
-   "u": "13:21"
+   "u": "13:21",
+   "i": "https://topproviders.com/__l5e/assets-v1/25bc87d5-f9cb-4410-bec1-d6ea5a51574d/ep02-split.jpg"
   },
   {
    "s": "09-feel-fine-after-a-fender-bender",
@@ -605,7 +659,8 @@
    "p": "Cerritos Chiropractic",
    "c": "Cerritos",
    "t": "Feel Fine After a Fender-Bender? What to Know Before You See a Chiropractor",
-   "u": "11:34"
+   "u": "11:34",
+   "i": "https://topproviders.com/__l5e/assets-v1/bf7c5d94-d512-434b-93d9-8cfd6c77836c/ep09-split.jpg"
   },
   {
    "s": "06-should-you-use-q-tips",
@@ -616,7 +671,8 @@
    "p": "Boise Hears",
    "c": "Meridian",
    "t": "Should You Use Q-Tips? Earwax, Hearing Checks & Hearing Protection",
-   "u": "15:19"
+   "u": "15:19",
+   "i": "https://topproviders.com/__l5e/assets-v1/d7e00317-d6ad-422b-a228-991edd084b9e/ep06-split.jpg"
   },
   {
    "s": "05-are-your-running-shoes-the-wrong-size",
@@ -627,7 +683,8 @@
    "p": "Dr. Howard Robins, DPM",
    "c": "New York",
    "t": "Are Your Running Shoes the Wrong Size?",
-   "u": "7:03"
+   "u": "7:03",
+   "i": "https://topproviders.com/__l5e/assets-v1/d2094c0b-717c-40e7-9b58-270b97eaa1d6/ep05-split.jpg"
   },
   {
    "s": "04-when-a-headache-needs-a-doctor",
@@ -638,7 +695,8 @@
    "p": "Central Jersey Neurological Institute",
    "c": "Matawan",
    "t": "When a Headache Needs a Doctor",
-   "u": "16:16"
+   "u": "16:16",
+   "i": "https://topproviders.com/__l5e/assets-v1/6e32122e-a301-47b2-b8eb-1e208b1dda76/ep04-split.jpg"
   },
   {
    "s": "03-what-a-good-chiropractor-actually-checks",
@@ -649,7 +707,8 @@
    "p": "Heritage Chiropractic Center",
    "c": "Las Cruces",
    "t": "What a Good Chiropractor Actually Checks",
-   "u": "10:41"
+   "u": "10:41",
+   "i": "https://topproviders.com/__l5e/assets-v1/1a0a0142-219c-4647-97e5-edabe48144f1/ep03-split.jpg"
   },
   {
    "s": "01-how-to-choose-a-vet-you-can-trust",
@@ -660,7 +719,8 @@
    "p": "Bellerose Animal Hospital",
    "c": "Queens",
    "t": "How to Choose a Vet You Can Trust",
-   "u": "7:54"
+   "u": "7:54",
+   "i": "https://topproviders.com/__l5e/assets-v1/53335161-4552-4aa7-a407-56433f2ba3fd/ep01-split.jpg"
   }
  ]
 }

@@ -99,7 +99,9 @@ function parse(html) {
       c = parts.length > 1 ? parts[parts.length - 1] : "";
       p = parts.length > 2 ? parts.slice(1, -1).join(", ") : "";
     }
-    out.push({ s: slug, d, v: VERTICALS[spec] || spec, n, r, p, c, t: title, u });
+    const img = pick(blk, /<img src="([^"]+)" alt="Episode thumbnail/);
+    const i = img ? (img.startsWith("/") ? "https://topproviders.com" + img : img) : "";
+    out.push({ s: slug, d, v: VERTICALS[spec] || spec, n, r, p, c, t: title, u, i });
   }
   return out;
 }

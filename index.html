@@ -4,188 +4,441 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Top Providers Podcast – Episodes by Vertical</title>
-<meta name="description" content="Every Top Providers Podcast episode by vertical, with search, filters and links. Updates automatically as new episodes are published.">
+<meta name="description" content="Every Top Providers Podcast episode by vertical, with search, filters and links. Updated hourly.">
 <meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#14382b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f7f9;--card:#fff;--ink:#14213d;--muted:#5b6475;--line:#e2e6ec;--accent:#1f4535;--accent2:#2e7d5b;--accent-soft:#e4f1ea;--new:#b45309;--new-soft:#fdf0dc;--radius:12px}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
-header{background:var(--accent);color:#fff;padding:28px 16px 24px}
-.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
-header .wrap{padding:0}
-h1{margin:0 0 6px;font-size:26px;line-height:1.2}
-header p{margin:0;color:#cfe3d8;max-width:760px}
-main{padding:20px 0 48px}
-section{margin-top:28px}
-h2{font-size:18px;margin:0 0 12px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
-.stat b{display:block;font-size:24px;line-height:1.2}
-.stat span{color:var(--muted);font-size:13px}
-.note{margin-top:12px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:8px;padding:10px 14px;color:var(--ink)}
-.note.warn{border-left-color:var(--new)}
-.status{font-size:12px;color:var(--muted);margin-top:8px}
-.controls{display:grid;grid-template-columns:2fr 1.3fr 1fr 1fr;gap:10px;margin-bottom:10px}
-label.f{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}
-input,select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
-input:focus,select:focus{outline:2px solid var(--accent2);outline-offset:0}
-.seg{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
-.seg button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer;color:var(--ink)}
-.seg button.on{background:var(--accent);border-color:var(--accent);color:#fff}
-.count{color:var(--muted);font-size:13px;margin:0 0 8px}
-.tablewrap{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-table{width:100%;border-collapse:collapse}
-th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:14px}
-th{background:#fafbfc;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
-tr:last-child td{border-bottom:0}
-td.num,th.num{text-align:right}
-.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
-.tag.new{background:var(--new-soft);color:var(--new)}
-.sub{color:var(--muted);font-size:13px}
-footer{color:var(--muted);font-size:12px;padding:0 0 32px}
-@media (max-width:820px){
- .stats{grid-template-columns:repeat(2,1fr)}
- .controls{grid-template-columns:1fr 1fr}
- .controls>div:first-child{grid-column:1/-1}
- table,thead,tbody,tr,td{display:block}
- thead{display:none}
- tr{padding:12px;border-bottom:1px solid var(--line)}
- tr:last-child{border-bottom:0}
- td{border:0;padding:2px 0}
- td[data-l]::before{content:attr(data-l) ": ";color:var(--muted);font-size:12px}
- td.num{text-align:left}
- h1{font-size:22px}
+:root{
+ --bg:#f4f7f5;--surface:#ffffff;--surface2:#f0f4f2;--ink:#0f1f19;--muted:#56665e;--line:#dfe7e2;
+ --brand:#14382b;--brand2:#1f7a57;--brand-ink:#ffffff;--ring:#1f7a57;
+ --new-bg:#fff1d6;--new-ink:#8a4b00;--feat-bg:#e3f3ea;--feat-ink:#0f5a3b;
+ --shadow:0 1px 2px rgba(15,31,25,.06),0 4px 14px rgba(15,31,25,.06);
+ --shadow-lg:0 2px 4px rgba(15,31,25,.08),0 14px 32px rgba(15,31,25,.14);
+ --chipH:56px;
+ --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
 }
+@media (prefers-color-scheme:dark){
+ :root{--bg:#0c1511;--surface:#142019;--surface2:#1a2a22;--ink:#e9f2ee;--muted:#9bb0a6;--line:#25372e;
+ --brand:#0f2a20;--brand2:#3fbf8a;--ring:#5fd9a6;--new-bg:#3a2a0c;--new-ink:#ffcb73;--feat-bg:#14392a;--feat-ink:#7be3b4;
+ --shadow:0 1px 2px rgba(0,0,0,.4),0 4px 14px rgba(0,0,0,.3);--shadow-lg:0 2px 4px rgba(0,0,0,.5),0 16px 36px rgba(0,0,0,.5)}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--font);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ring);outline-offset:2px;border-radius:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+
+/* hero */
+.hero{position:relative;color:#fff;background:radial-gradient(1200px 500px at 85% -10%,rgba(63,191,138,.35),transparent 60%),radial-gradient(900px 480px at -10% 110%,rgba(43,106,80,.7),transparent 60%),linear-gradient(135deg,#0c2a20,#14382b 55%,#1d5a43);overflow:hidden}
+.hero:after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(180deg,#000,transparent 85%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;padding-top:56px;padding-bottom:44px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#a8e6c9;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:6px 12px;border-radius:999px}
+.eyebrow svg{width:14px;height:14px}
+h1{margin:18px 0 10px;font-size:clamp(34px,6vw,60px);line-height:1.05;font-weight:800;letter-spacing:-.03em}
+h1 span{display:block;background:linear-gradient(90deg,#7be3b4,#d6f7e7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lede{margin:0;max-width:640px;font-size:clamp(16px,2.2vw,19px);color:#cfe7dc}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:11px 18px;font-weight:600;font-size:14px;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:active{transform:translateY(1px)}
+.btn.light{background:#fff;color:#0f3b2a;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.btn.light:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.btn.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.btn.ghost:hover{background:rgba(255,255,255,.18)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:16px 18px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.stat b{display:block;font-size:clamp(24px,3.4vw,34px);line-height:1.1;font-weight:800;letter-spacing:-.02em}
+.stat span{display:block;margin-top:4px;font-size:13px;color:#b9d8ca}
+.stat.hot{background:rgba(255,193,92,.14);border-color:rgba(255,193,92,.4)}
+.stat.hot b{color:#ffd38a}
+.updated{margin-top:16px;font-size:12.5px;color:#a3c7b7;display:flex;align-items:center;gap:8px}
+.dot{width:8px;height:8px;border-radius:50%;background:#7be3b4;box-shadow:0 0 0 4px rgba(123,227,180,.2)}
+.dot.off{background:#ffcb73;box-shadow:0 0 0 4px rgba(255,203,115,.2)}
+
+/* controls */
+.controls{padding-top:28px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.field{display:flex;flex-direction:column;gap:5px;min-width:150px}
+.field.grow{flex:1 1 280px}
+.field label,.lbl{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.02em}
+.inputwrap{position:relative}
+.inputwrap svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted);pointer-events:none}
+input[type=search],select{width:100%;height:44px;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:0 12px;box-shadow:var(--shadow);transition:border-color .15s,box-shadow .15s}
+input[type=search]{padding-left:40px}
+select{appearance:none;-webkit-appearance:none;padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%2379897f'%3E%3Cpath d='M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:18px;cursor:pointer}
+.sortfield select{border-color:var(--brand2);box-shadow:0 0 0 3px rgba(31,122,87,.14),var(--shadow);font-weight:600}
+input:hover,select:hover{border-color:var(--brand2)}
+.seg{display:inline-flex;background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:3px;gap:2px;flex-wrap:wrap}
+.seg button{border:0;background:transparent;border-radius:9px;padding:8px 13px;font-size:13.5px;font-weight:600;color:var(--muted);cursor:pointer;transition:background .15s,color .15s,box-shadow .15s;white-space:nowrap}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.row2{margin-top:14px;align-items:center;justify-content:space-between}
+.count{font-size:14px;color:var(--muted);font-weight:500}
+.count b{color:var(--ink)}
+.linkbtn{background:none;border:0;color:var(--brand2);font-weight:600;cursor:pointer;padding:6px 8px;border-radius:8px}
+.linkbtn:hover{text-decoration:underline}
+.tools{display:flex;gap:6px;align-items:center}
+
+/* chip bar */
+.chipbar{position:sticky;top:0;z-index:30;margin-top:18px;background:color-mix(in srgb,var(--bg) 95%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);border-top:1px solid var(--line)}
+.chipbar .wrap{display:flex;align-items:center;gap:8px;padding-top:10px;padding-bottom:10px}
+.chips{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 2px 4px;margin:-2px;flex:1;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.chip{flex:0 0 auto;scroll-snap-align:start;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 13px 7px 11px;font-size:13.5px;font-weight:600;cursor:pointer;transition:transform .12s,box-shadow .12s,background .12s,border-color .12s;white-space:nowrap}
+.chip:hover{transform:translateY(-1px);box-shadow:var(--shadow);border-color:hsl(var(--h,150) 50% 55%)}
+.chip i{width:9px;height:9px;border-radius:50%;background:hsl(var(--h,150) 65% 48%)}
+.chip em{font-style:normal;font-size:12px;color:var(--muted);font-weight:600}
+.chip[aria-pressed=true]{background:hsl(var(--h,150) 60% 38%);border-color:transparent;color:#fff}
+.chip[aria-pressed=true] i{background:#fff}
+.chip[aria-pressed=true] em{color:rgba(255,255,255,.85)}
+.chip.all{--h:155}
+.arrow{flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--surface);cursor:pointer;display:grid;place-items:center;box-shadow:var(--shadow)}
+.arrow:hover{border-color:var(--brand2)}
+.arrow svg{width:16px;height:16px}
+
+/* results */
+main{padding:8px 0 56px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.group{margin-top:8px}
+.ghead{position:sticky;top:var(--chipH);z-index:20;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 0 12px;margin:0 0 14px;background:var(--bg);box-shadow:-14px 0 0 var(--bg),14px 0 0 var(--bg);border-bottom:2px solid hsl(var(--h,150) 55% 55% / .55)}
+.ghead h2{margin:0;font-size:21px;font-weight:800;letter-spacing:-.02em}
+.ghead .n{font-size:12.5px;font-weight:700;color:hsl(var(--h,150) 60% 28%);background:hsl(var(--h,150) 70% 92%);padding:3px 10px;border-radius:999px}
+.ghead .gs{margin-left:auto;font-size:13px;color:var(--muted)}
+.gdot{width:14px;height:14px;border-radius:5px;background:hsl(var(--h,150) 65% 48%)}
+.group+.group{margin-top:30px}
+@media (prefers-color-scheme:dark){.ghead .n{color:hsl(var(--h,150) 80% 82%);background:hsl(var(--h,150) 40% 20%)}}
+
+.card{position:relative;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s,border-color .22s;animation:rise .45s both}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:hsl(var(--h,150) 45% 60% / .7)}
+.card.feat{border-color:hsl(var(--h,150) 50% 50% / .6);box-shadow:0 0 0 1px hsl(var(--h,150) 50% 50% / .35),var(--shadow)}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.thumb{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:linear-gradient(135deg,hsl(var(--h,150) 45% 26%),hsl(var(--h,150) 50% 14%));text-decoration:none}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
+.card:hover .thumb img{transform:scale(1.05)}
+.ini{position:absolute;inset:0;display:grid;place-items:center;font-size:44px;font-weight:800;color:rgba(255,255,255,.9);letter-spacing:.02em}
+.thumb:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.45))}
+.play{position:absolute;z-index:2;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;opacity:0;transform:scale(.8);transition:opacity .2s,transform .2s;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.play svg{width:22px;height:22px;margin-left:3px;color:#0f3b2a}
+.card:hover .play,.thumb:focus-visible .play{opacity:1;transform:scale(1)}
+.dur{position:absolute;z-index:2;right:10px;bottom:10px;background:rgba(0,0,0,.72);color:#fff;font-size:12px;font-weight:600;padding:3px 8px;border-radius:7px;font-variant-numeric:tabular-nums}
+.tagrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.flag{font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.flag.new{background:#ffb938;color:#4a2800}
+.flag.feat{background:var(--feat-bg);color:var(--feat-ink);display:inline-flex;gap:5px;align-items:center}
+.flag.feat svg{width:11px;height:11px;color:#e0a100}
+.body{display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px;flex:1}
+.badge{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:hsl(var(--h,150) 70% 92%);color:hsl(var(--h,150) 65% 26%);border:0;cursor:pointer;transition:filter .15s}
+.badge:hover{filter:brightness(.95)}
+@media (prefers-color-scheme:dark){.badge{background:hsl(var(--h,150) 40% 21%);color:hsl(var(--h,150) 85% 82%)}}
+.card h3{margin:2px 0 0;font-size:19px;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+.meta{font-size:13.5px;color:var(--muted);display:flex;flex-direction:column;gap:2px}
+.meta .role{color:var(--ink);font-weight:500}
+.meta svg{width:13px;height:13px;vertical-align:-2px;margin-right:4px}
+.title{font-size:13.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:2px 0 0}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:12px}
+.date{font-size:13px;color:var(--muted);font-weight:500}
+.watch{display:inline-flex;align-items:center;gap:7px;background:var(--brand2);color:#fff;text-decoration:none;font-weight:600;font-size:13.5px;padding:9px 14px;border-radius:11px;transition:transform .15s,box-shadow .15s,filter .15s}
+@media (prefers-color-scheme:dark){.watch{color:#062a1b}}
+.watch:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(31,122,87,.4);filter:brightness(1.05)}
+.watch svg{width:14px;height:14px}
+.newer{font-size:12.5px;color:var(--new-ink);background:var(--new-bg);border-radius:10px;padding:6px 10px}
+.empty{text-align:center;padding:72px 16px;color:var(--muted)}
+.empty h2{color:var(--ink);margin:0 0 6px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:13px}
+footer a{color:var(--brand2);font-weight:600}
+@media (max-width:860px){
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .hero .wrap{padding-top:40px;padding-bottom:32px}
+ .arrow{display:none}
+}
+@media (max-width:560px){
+ .hero .wrap{padding-top:28px;padding-bottom:22px}
+ h1{margin:14px 0 8px}
+ .hero p.lede{font-size:15px}
+ .hero-actions{margin-top:16px;gap:8px}.btn{padding:9px 14px;font-size:13px}
+ .stats{gap:10px;margin-top:22px}.stat{padding:12px 14px;border-radius:14px}.stat b{font-size:22px}.stat span{font-size:12px}
+ .updated{font-size:12px;align-items:flex-start}.updated .dot{margin-top:5px;flex:0 0 8px}
+ .controls{padding-top:20px}
+ .field .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .row{gap:10px}.row2{margin-top:10px}
+ .seg button{font-size:13px}
+ .card h3{font-size:18px}
+ .wrap{padding:0 16px}
+ .grid{grid-template-columns:1fr;gap:18px}
+ .field{min-width:calc(50% - 6px);flex:1 1 calc(50% - 6px)}
+ .field.grow{flex-basis:100%}
+ .seg{width:100%}.seg button{flex:1;padding:8px 6px}
+ .ghead h2{font-size:18px}.ghead .gs{margin-left:0;width:100%}
+ .row2{align-items:flex-start;flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<h1>Top Providers Podcast – Episodes by Vertical</h1>
-<p>Every episode of the Top Providers Podcast, grouped by vertical, with the reference provider for each vertical. The list updates automatically as new episodes are published.</p>
-</div></header>
-<main><div class="wrap">
-<div class="stats" id="stats"></div>
-<div id="callout"></div>
-<div class="status" id="status"></div>
+<header class="hero">
+ <div class="wrap">
+  <span class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg>Top Providers Podcast</span>
+  <h1>Episodes <span>by Vertical</span></h1>
+  <p class="lede">Every conversation with the doctors and vets on the show, organized by specialty. Pick a vertical, find a featured example, and jump straight to the episode.</p>
+  <div class="hero-actions">
+   <a class="btn light" href="#browse">Browse by vertical</a>
+   <a class="btn ghost" href="https://topproviders.com/podcast" target="_blank" rel="noopener">topproviders.com/podcast ↗</a>
+  </div>
+  <div class="stats" id="stats" aria-label="Key numbers"></div>
+  <div class="updated" id="status"></div>
+ </div>
+</header>
 
-<section>
-<h2>Reference provider by vertical</h2>
-<div class="tablewrap"><table id="doc"><thead><tr><th>Vertical</th><th>Provider</th><th>Practice, city</th><th>Recorded</th><th class="num">Episodes</th><th>Status</th></tr></thead><tbody></tbody></table></div>
-<p class="sub" id="docnote"></p>
-</section>
+<section class="controls" aria-label="Search and filters"><div class="wrap">
+ <div class="row">
+  <div class="field grow"><label for="q">Search</label>
+   <div class="inputwrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Provider, practice, city or topic" autocomplete="off"></div></div>
+  <div class="field sortfield"><label for="sort">Sort by</label>
+   <select id="sort"><option value="vertical">Vertical (A–Z)</option><option value="newest">Newest first</option><option value="name">Provider (A–Z)</option></select></div>
+  <div class="field"><label for="month">Date</label><select id="month"></select></div>
+  <div class="field"><span class="lbl" id="vl">View</span>
+   <div class="seg" role="group" aria-labelledby="vl" id="view">
+    <button type="button" data-v="grouped" aria-pressed="true">By vertical</button>
+    <button type="button" data-v="grid" aria-pressed="false">All</button>
+    <button type="button" data-v="featured" aria-pressed="false">Featured</button>
+   </div></div>
+ </div>
+ <div class="row row2">
+  <div class="seg" role="group" aria-label="Status filter" id="status-seg">
+   <button type="button" data-s="all" aria-pressed="true">All</button>
+   <button type="button" data-s="doc" aria-pressed="false">In doc</button>
+   <button type="button" data-s="new" aria-pressed="false">New since doc</button>
+   <button type="button" data-s="notdoc" aria-pressed="false">Not in doc</button>
+  </div>
+  <div class="tools"><span class="count" id="count" role="status" aria-live="polite"></span><button type="button" class="linkbtn" id="clear" hidden>Clear filters</button><button type="button" class="linkbtn" id="copy">Copy link</button></div>
+ </div>
+</div></section>
 
-<section>
-<h2>All episodes</h2>
-<div class="controls">
- <div><label class="f" for="q">Search</label><input id="q" type="search" placeholder="Provider, practice, city or topic"></div>
- <div><label class="f" for="vert">Vertical</label><select id="vert"></select></div>
- <div><label class="f" for="month">Date</label><select id="month"></select></div>
- <div><label class="f" for="sort">Sort by</label><select id="sort"><option value="newest">Newest first</option><option value="name">Provider A–Z</option><option value="vertical">Vertical</option></select></div>
-</div>
-<div class="seg" id="seg"></div>
-<p class="count" id="count"></p>
-<div class="tablewrap" id="eptable"><table><thead><tr><th>Date</th><th>Vertical</th><th>Provider</th><th>Practice, city</th><th>Episode</th><th>Status</th></tr></thead><tbody id="eps"></tbody></table></div>
-</section>
-</div>
-<div class="wrap"><footer>Episode data comes from <a href="https://topproviders.com/podcast" target="_blank" rel="noopener">topproviders.com/podcast</a> and is checked every hour. "In doc" marks the reference provider for each vertical as of Dec 4, 2026; "New since doc" marks episodes published after that date or in a vertical not yet covered.</footer></div>
-</main>
+<nav class="chipbar" id="browse" aria-label="Verticals"><div class="wrap">
+ <button type="button" class="arrow" id="prev" aria-label="Scroll verticals left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+ <div class="chips" id="chips" role="group" aria-label="Filter by vertical (select several)"></div>
+ <button type="button" class="arrow" id="next" aria-label="Scroll verticals right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+</div></nav>
+
+<main><div class="wrap" id="results"></div></main>
+<footer><div class="wrap">Episode data comes from <a href="https://topproviders.com/podcast" target="_blank" rel="noopener">topproviders.com/podcast</a> and is checked every hour. "In doc" marks the featured example for each vertical as of Dec 4, 2026; "New since doc" marks episodes published after that date or in a vertical not yet covered.</div></footer>
+
 <script>
-var FALLBACK = [{"s":"ep81-ana-primera-lloyd","d":"2026-12-03","v":"Clinical Nutrition","n":"Ana Primera-Lloyd, MS, CCN","r":"Clinical Nutritionist","p":"Primera Wellness & Functional Medicine","c":"San Antonio","t":"Ana Primera-Lloyd, Clinical Nutritionist | Bloating, Always Tired & Real Nutrition Advice","u":"20:07"},{"s":"ep80-martin-opoku-gyamfi","d":"2026-12-03","v":"Naturopathic Medicine","n":"Dr. Martin Opoku Gyamfi, ND","r":"Naturopathic Doctor","p":"ProNatural Wellness Group","c":"Berlin","t":"Dr. Martin Opoku Gyamfi, Naturopathic Doctor | Blood Sugar, Heartburn & Family History","u":"19:56"},{"s":"ep79-nick-giesler","d":"2026-12-03","v":"Dentistry","n":"Dr. Nick Giesler, DDS","r":"Dentist","p":"Giesler Dental","c":"Jasper","t":"Dr. Nick Giesler, Family Dentist | Putting Off the Dentist, Nervous Patients & Dentures","u":"18:01"},{"s":"ep78-ranita-kirshon","d":"2026-11-30","v":"Aesthetics (Esthetician)","n":"Ranita Kirshon","r":"Esthetician","p":"Aesthetique Med Spa","c":"Naples","t":"Ranita Kirshon, Licensed Esthetician | Skin After 40, Menopause & Inside-Out Skin Care","u":"8:18"},{"s":"ep77-audrey-forka","d":"2026-11-30","v":"Psychiatric Nurse Practitioner","n":"Dr. Audrey Forka, DNP, PMHNP-BC","r":"Psychiatric Nurse Practitioner","p":"Norkris Services","c":"Havre de Grace","t":"Dr. Audrey Forka, PMHNP | Rough Patch or Something More? Medication Worries, Teens & Your First Visit","u":"13:53"},{"s":"ep73-warran-grajalez","d":"2026-11-30","v":"Chiropractic","n":"Dr. Warran Grajalez, DC","r":"Chiropractor","p":"The Wellness Way Jupiter","c":"Jupiter","t":"Dr. Warran Grajalez, DC | Your First Chiropractic Visit, Tech Neck & Functional Health in Plain English","u":"15:13"},{"s":"ep76-eric-hansen","d":"2026-11-30","v":"Veterinary","n":"Dr. Eric Hansen, DVM","r":"Veterinarian","p":"A Caring Vet","c":"Lindon","t":"Dr. Eric Hansen, DVM | Pet Emergencies, Hidden Pain, Dental Care & the Pet Food Myth","u":"18:36"},{"s":"ep72-igor-gongalskyy","d":"2026-11-20","v":"Chiropractic","n":"Dr. Igor Gongalskyy, DC","r":"Chiropractor","p":"GMG Health and Wellness","c":"Mississauga","t":"Dr. Igor Gongalskyy, DC | Desk Neck, That Cracking Sound & When NOT to See a Chiropractor","u":"14:25"},{"s":"ep71-erica-bindrim","d":"2026-11-19","v":"Psychiatric Nurse Practitioner","n":"Erica Bindrim, PMHNP","r":"Psychiatric Nurse Practitioner","p":"Warrenton Mind and Body Clinic","c":"Warrenton","t":"Erica Bindrim, PMHNP | Rough Patch or Time to Get Help? Teens, Adult ADHD & Your First Visit","u":"21:15"},{"s":"ep74-kristie-nguyen","d":"2026-11-19","v":"Optometry","n":"Dr. Kristie Nguyen, OD","r":"Optometrist","p":"Dr. Kristie Nguyen PLLC","c":"Winter Park","t":"Dr. Kristie Nguyen, OD | Dry Eyes, Kids' Nearsightedness & What a Good Eye Exam Includes","u":"9:58"},{"s":"ep65-kevin-keyes","d":"2026-11-19","v":"Chiropractic","n":"Dr. Kevin Keyes, DC","r":"Chiropractor","p":"Woodlands Family Chiropractic","c":"The Woodlands","t":"Dr. Kevin Keyes, DC | Choosing a Chiropractor, X-Rays, Headaches & Neck Pain","u":"17:40"},{"s":"ep60-megan-lawton","d":"2026-11-18","v":"Aesthetic Nurse Injector","n":"Megan Lawton, RN","r":"Aesthetic Nurse Injector","p":"EDIT Aesthetics and Wellness","c":"Scottsdale","t":"Megan Lawton, RN | Botox vs. Filler, Natural-Looking Results & Your First Consultation","u":"14:01"},{"s":"ep70-craig-gruber","d":"2026-11-17","v":"Chiropractic","n":"Dr. Craig Gruber, DC","r":"Chiropractor","p":"Discover Integrated Health","c":"Kennesaw","t":"Dr. Craig Gruber, DC | Pain After a Car Accident, Whiplash & Your First Chiropractic Visit","u":"14:52"},{"s":"ep75-guerda-johnson","d":"2026-11-17","v":"Family Nurse Practitioner","n":"Guerda Johnson, APRN, FNP-C","r":"Family Nurse Practitioner","p":"Smart Choice Medical Clinic","c":"Tyler","t":"Guerda Johnson, APRN, FNP-C | Unrushed Primary Care, Hormones & Weight in Tyler, TX","u":"17:05"},{"s":"ep69-jeff-boyajian","d":"2026-11-17","v":"Chiropractic","n":"Dr. Jeff Boyajian, DC","r":"Chiropractor","p":"Seabright Family Chiropractic","c":"Capitola","t":"Dr. Jeff Boyajian, DC | Gentle Chiropractic, Your First Visit & Desk-Day Back Tips","u":"17:40"},{"s":"ep68-marylene-vitiello","d":"2026-11-17","v":"Dentistry","n":"Dr. Marylene Vitiello, DDS","r":"Dentist","p":"Tooth Fairy World","c":"Chicago","t":"Dr. Marylene Vitiello, DDS | Your Child's First Dental Visit, Baby Teeth & Nervous Kids","u":"13:55"},{"s":"ep67-varsha-rathod","d":"2026-11-17","v":"Functional Medicine (MD)","n":"Dr. Varsha Rathod, MD","r":"Functional Medicine","p":"FAIM - Functional and Integrative Medicine","c":"Casselberry","t":"Dr. Varsha Rathod, MD | Normal Labs but Still Exhausted? Functional Medicine, Explained","u":"11:10"},{"s":"ep61-brianna-rhue","d":"2026-11-12","v":"Optometry","n":"Dr. Brianna Rhue, OD","r":"Optometrist","p":"West Broward Eyecare Associates","c":"Tamarac","t":"Dr. Brianna Rhue, OD | Kids' Glasses, Myopia Management & What to Ask at an Eye Exam","u":"15:17"},{"s":"ep64-kevin-zelaya","d":"2026-11-12","v":"Chiropractic","n":"Dr. Kevin Zelaya, DC","r":"Chiropractor","p":"New Wave Chiropractic","c":"Bunnell","t":"Dr. Kevin Zelaya, DC | Gentle Chiropractic for Babies, Pregnancy & New Moms","u":"16:02"},{"s":"ep62-david-dalton","d":"2026-11-12","v":"Family Medicine","n":"Dr. David Dalton, DO","r":"Family Medicine","p":"The Country Doc Shop","c":"Cedar City","t":"Dr. David Dalton, DO | Family Medicine, Hands-On Care & When Back Pain Can't Wait","u":"9:45"},{"s":"ep50-nicole-anzalone","d":"2026-11-10","v":"Audiology","n":"Dr. Nicole Anzalone, Au.D.","r":"Audiologist","p":"Syracuse Hearing Solutions","c":"Camillus","t":"Dr. Nicole Anzalone, Audiologist | Hearing Tests, Early Signs & Ringing in Your Ears","u":"15:08"},{"s":"ep49-ryan-trevino","d":"2026-11-10","v":"Dentistry","n":"Dr. Ryan Trevino, DDS","r":"Dentist","p":"Trevino Dental Group","c":"Sugar Land","t":"Dr. Ryan Trevino, Dentist | Your First Visit, Crowns & Gentle Dental Care","u":"11:50"},{"s":"ep39-heidi-kao","d":"2026-11-10","v":"Acupuncture","n":"Dr. Heidi Kao, DAOM, LAc","r":"Acupuncturist","p":"Integrative Wellness Center","c":"Oakland","t":"Dr. Heidi Kao, Licensed Acupuncturist | Acupuncture, Fertility & What to Expect","u":"9:44"},{"s":"ep48-bob-ross-pavlik","d":"2026-11-06","v":"Hearing Instrument Specialist","n":"Bob Pavlik & Ross Pavlik","r":"Hearing specialists","p":"Brookway Hearing Center","c":"Strongsville","t":"Bob & Ross Pavlik, Hearing Instrument Specialists | Early Signs & Protecting Your Hearing","u":"19:15"},{"s":"ep46-chad-blaker","d":"2026-11-06","v":"Chiropractic","n":"Dr. Chad Blaker, DC","r":"Chiropractor","p":"Blaker Integrative Chiropractic","c":"Towson","t":"Dr. Chad Blaker, Chiropractor | Gentle Adjusting, Soft Tissue & What to Expect","u":"14:09"},{"s":"ep45-jason-yoder","d":"2026-11-06","v":"Chiropractic","n":"Dr. Jason Yoder, DC","r":"Chiropractor","p":"Palmetto Chiropractic Center","c":"Lexington","t":"Dr. Jason Yoder, Chiropractor | First Visit, The Pop & When to See a Medical Doctor","u":"13:44"},{"s":"ep43-ryan-roenigk","d":"2026-11-05","v":"Physical Therapy","n":"Ryan Roenigk, PT, ATC","r":"Physical therapist","p":"Return 2 Physical Therapy","c":"Fort Worth","t":"Ryan Roenigk, Physical Therapist & Athletic Trainer | Hurt Working Out? When to Rest vs. Move","u":"20:35"},{"s":"ep41-nathaniel-thise","d":"2026-11-04","v":"Muscle Activation Techniques","n":"Nathaniel Thise, MATRx","r":"Muscle Activation Techniques Specialist","p":"Muscle Activation of Arizona","c":"Scottsdale","t":"Nate Thise, Muscle Activation Techniques Specialist | Why Is That Muscle So Tight?","u":"18:59"},{"s":"ep40-alison-basak","d":"2026-11-04","v":"Dermatology","n":"Dr. Alison Basak, MD","r":"Dermatology","p":"Dermatology Healthcare Excellence","c":"Lakewood","t":"Dr. Alison Basak, Dermatologist & Mohs Surgeon | Which Skin Spots Are Worth a Visit?","u":"21:31"},{"s":"ep37-jason-stepkovitch","d":"2026-11-02","v":"Psychiatry","n":"Dr. Jason Stepkovitch, MD","r":"Psychiatrist","p":"CNY Psychiatry","c":"Marcellus","t":"Dr. Jason Stepkovitch, Psychiatrist | When Antidepressants Haven't Helped","u":"15:54"},{"s":"ep36-dawn-white","d":"2026-10-30","v":"Family Nurse Practitioner","n":"Dawn White, CNP","r":"Family Nurse Practitioner","p":"Rooted Wellness","c":"Coshocton","t":"Dawn White, CNP | Tired, Bloated and Told Your Labs Are Normal?","u":"9:43"},{"s":"ep35-fred-woods","d":"2026-10-30","v":"Chiropractic","n":"Dr. Fred Woods, DC","r":"Chiropractor","p":"Back On Track Chiropractic","c":"Olive Branch","t":"Dr. Fred Woods, Chiropractor | Numbness in Your Feet? Disc Pain, Decompression & That Pop","u":"10:30"},{"s":"ep34-candace-mooney","d":"2026-10-30","v":"Certified Nurse-Midwife (Med Spa)","n":"Candace Mooney, RN, CNM","r":"Certified Nurse-Midwife","p":"Elegant Aesthetics","c":"Riverside","t":"Candace Mooney, RN, CNM | Natural Results at a Med Spa: What to Ask Before You Book","u":"12:22"},{"s":"ep33-marie-starling","d":"2026-10-30","v":"Functional Medicine Practitioner","n":"Dr. Marie Starling","r":"Functional Medicine Practitioner","p":"The Healing Center Denver","c":"Centennial","t":"Dr. Marie Starling, Functional Medicine Practitioner | Labs Normal But You Still Feel Awful?","u":"9:39"},{"s":"ep32-blaine-guelde","d":"2026-10-30","v":"Psychiatric Nurse Practitioner","n":"Blaine Guelde, APRN","r":"Psychiatric Nurse Practitioner","p":"Integrative Health & Healing","c":"Orlando","t":"Therapist, Psychiatrist or Psych NP? When to Get Mental Health Help | Blaine Guelde, APRN","u":"15:09"},{"s":"ep31-lau","d":"2026-10-29","v":"Dentistry","n":"Dr. Casey Lau, Dr. Terence Lau & Dr. Kayla Lau","r":"Dentists","p":"Mid-Valley Dental Care","c":"Northridge","t":"What to Look For in a Dentist & Why Saving Your Teeth Matters | Drs. Casey, Terence & Kayla Lau, Dentists","u":"18:35"},{"s":"ep19-chetan-vaid","d":"2026-10-29","v":"Internal Medicine","n":"Dr. Chetan Vaid, MD","r":"Internal Medicine","p":"Greenwich Private Medicine","c":"Cos Cob","t":"How to Choose a Primary Care Doctor | Dr. Chetan Vaid, Internist","u":"14:14"},{"s":"ep27-sharif-alsabbagh","d":"2026-10-29","v":"Dentistry","n":"Dr. Sharif Alsabbagh, DDS","r":"Dentist","p":"Saba Dental Centre","c":"London","t":"Scared of the Dentist? Sedation, Wisdom Teeth & Implants Explained | Dr. Sharif Alsabbagh, Dentist","u":"14:56"},{"s":"ep28-christopher-fabricius","d":"2026-10-28","v":"Naturopathic Medicine","n":"Dr. Christopher Fabricius, ND","r":"Naturopathic Doctor","p":"Living Medicine","c":"Lehi","t":"Why a First Visit With This Naturopathic Doctor Takes Six Hours | Dr. Christopher Fabricius, ND","u":"11:42"},{"s":"ep30-laura-cayce","d":"2026-10-27","v":"Chiropractic","n":"Dr. Laura Cayce, DC","r":"Chiropractor","p":"Pillar Health Co.","c":"Champaign","t":"How to Choose a Chiropractor | Dr. Laura Cayce, D.C.","u":"12:51"},{"s":"ep29-sandra-bouzaglou","d":"2026-10-26","v":"Plastic Surgery","n":"Dr. Sandra Bouzaglou, MD, FACS","r":"Plastic Surgeon","p":"The Center for Plastic Surgery and Med Spa","c":"Lexington","t":"How to Choose a Plastic Surgeon & What Awake Surgery Is Really Like | Sandra Bouzaglou, MD, FACS","u":"11:06"},{"s":"ep20-kirpal-singh","d":"2026-10-23","v":"General Surgery","n":"Dr. Kirpal Singh, MD, FACS","r":"General Surgeon","p":"North Indy Surgical","c":"Indianapolis","t":"Hernias, Gallbladder Attacks & Robotic Surgery: When to See a Surgeon | Kirpal Singh, MD, FACS","u":"11:21"},{"s":"ep22-julia-buchkina","d":"2026-10-23","v":"Functional Medicine (MD)","n":"Dr. Julia Buchkina, MD, MPH","r":"Functional Medicine","p":"Upstream Functional Medicine","c":"Iowa City","t":"What Functional Medicine Really Is & What Happens at Your First Visit","u":"16:16"},{"s":"ep08-matt-bindewald","d":"2026-10-23","v":"Plastic Surgery","n":"Dr. Matt Bindewald, MD, FACS","r":"Plastic Surgeon","p":"San Antonio Plastic Surgery Center","c":"San Antonio","t":"Loose Skin After Weight Loss, Tummy Tuck vs. Panniculectomy & Implant Myths | Dr. Matt Bindewald, MD, FACS","u":"17:52"},{"s":"ep18-luciana-andrus","d":"2026-10-23","v":"Massage Therapy","n":"Luciana Andrus, LMT","r":"Massage Therapist","p":"Just For You Bodywork & Massage","c":"San Francisco","t":"Lymphatic Drainage After Surgery: Warning Signs, Healing Timelines & What Your First Session Is Like","u":"9:31"},{"s":"ep17-sonya-johnson","d":"2026-10-21","v":"Dermatology","n":"Dr. Sonya Campbell Johnson, MD","r":"Dermatology","p":"Dermatology Associates, PC","c":"Indianapolis","t":"What to Look for in a Dermatologist: Dark Spots, Hair Loss & Adult Acne","u":"13:43"},{"s":"ep16-eric-pifer","d":"2026-10-19","v":"Internal Medicine","n":"Dr. Eric Pifer, MD","r":"Internal Medicine","p":"LifeLab Concierge Medicine","c":"San Francisco","t":"What to Look for in a Doctor After 65, Staying Strong & Sleeping Better","u":"12:55"},{"s":"ep07-john-moore","d":"2026-10-19","v":"Chiropractic","n":"Dr. John Moore, DC","r":"Chiropractor","p":"AmeriHealth Chiropractic & Wellness","c":"Lewis Center","t":"Tech Neck, Car Accidents & What Your Feet Have to Do With Back Pain","u":"16:20"},{"s":"ep15-edward-neill","d":"2026-10-19","v":"Chiropractic","n":"Dr. Edward Neill, DC","r":"Chiropractor","p":"Texas Body Clinic","c":"Carrollton","t":"What to Look for in a Chiropractor, Desk Posture & Dry Needling","u":"15:40"},{"s":"ep13-john-reinisch","d":"2026-10-19","v":"Plastic Surgery","n":"Dr. John Reinisch, MD","r":"Plastic Surgeon","p":"Reinisch Plastic Surgery","c":"Beverly Hills","t":"Microtia & Ear Reconstruction: What Parents Should Know","u":"12:44"},{"s":"ep12-shirley-gutkowski","d":"2026-10-16","v":"Myofunctional Therapy","n":"Shirley Gutkowski, RDH","r":"Myofunctional Therapist","p":"Primal Air","c":"Sun Prairie","t":"Mouth Breathing, Snoring & Thumb-Sucking: What Parents Should Know","u":"14:14"},{"s":"ep11-melissa-muller","d":"2026-10-16","v":"Aesthetics (Esthetician)","n":"Melissa Muller","r":"Esthetician","p":"Mirrored Image Beauty & Wellness","c":"Oconomowoc","t":"What to Know Before Laser Hair Removal & One Habit for Better Skin","u":"8:59"},{"s":"ep10-clark-beck","d":"2026-10-15","v":"Physical Therapy","n":"Dr. Clark Beck, PT, DPT","r":"Physical therapist","p":"To The Point Physical Therapy","c":"Centerville","t":"Stuck Neck, Back Pain & Dry Needling: What a Physical Therapist Wants You to Know","u":"12:34"},{"s":"ep02-erin-sweeney","d":"2026-10-15","v":"Dentistry","n":"Dr. Erin Sweeney, DDS","r":"Dentist","p":"Erin Sweeney DDS","c":"Williamsville","t":"Scared of the Dentist? What to Look For & How to Fix a Chipped Tooth","u":"13:21"},{"s":"09-feel-fine-after-a-fender-bender","d":"2026-10-14","v":"Chiropractic","n":"Dr. Kent Choi, DC","r":"Chiropractor","p":"Cerritos Chiropractic","c":"Cerritos","t":"Feel Fine After a Fender-Bender? What to Know Before You See a Chiropractor","u":"11:34"},{"s":"06-should-you-use-q-tips","d":"2026-10-14","v":"Hearing Instrument Specialist","n":"Tony Johns","r":"Hearing instrument specialist","p":"Boise Hears","c":"Meridian","t":"Should You Use Q-Tips? Earwax, Hearing Checks & Hearing Protection","u":"15:19"},{"s":"05-are-your-running-shoes-the-wrong-size","d":"2026-10-12","v":"Podiatry","n":"Dr. Howard Robins, DPM","r":"Podiatrist","p":"Dr. Howard Robins, DPM","c":"New York","t":"Are Your Running Shoes the Wrong Size?","u":"7:03"},{"s":"04-when-a-headache-needs-a-doctor","d":"2026-10-12","v":"Neurology","n":"Dr. Maria Choy, MD","r":"Neurologist","p":"Central Jersey Neurological Institute","c":"Matawan","t":"When a Headache Needs a Doctor","u":"16:16"},{"s":"03-what-a-good-chiropractor-actually-checks","d":"2026-10-12","v":"Chiropractic","n":"Dr. Joseph Wilson, DC","r":"Chiropractor","p":"Heritage Chiropractic Center","c":"Las Cruces","t":"What a Good Chiropractor Actually Checks","u":"10:41"},{"s":"01-how-to-choose-a-vet-you-can-trust","d":"2026-10-07","v":"Veterinary","n":"Dr. Mariliz Hernandez, DVM","r":"Veterinarian","p":"Bellerose Animal Hospital","c":"Queens","t":"How to Choose a Vet You Can Trust","u":"7:54"}];
+var FALLBACK = [{"s":"ep81-ana-primera-lloyd","d":"2026-12-03","v":"Clinical Nutrition","n":"Ana Primera-Lloyd, MS, CCN","r":"Clinical Nutritionist","p":"Primera Wellness & Functional Medicine","c":"San Antonio","t":"Ana Primera-Lloyd, Clinical Nutritionist | Bloating, Always Tired & Real Nutrition Advice","u":"20:07","i":"https://topproviders.com/__l5e/assets-v1/6cd7fffd-ef2c-4949-9edf-c6fbb3d5309d/ana-primera-lloyd-split.jpg"},{"s":"ep80-martin-opoku-gyamfi","d":"2026-12-03","v":"Naturopathic Medicine","n":"Dr. Martin Opoku Gyamfi, ND","r":"Naturopathic Doctor","p":"ProNatural Wellness Group","c":"Berlin","t":"Dr. Martin Opoku Gyamfi, Naturopathic Doctor | Blood Sugar, Heartburn & Family History","u":"19:56","i":"https://topproviders.com/__l5e/assets-v1/b2b5c175-9b9c-49ae-afac-1538dc023fdc/martin-opoku-gyamfi-split.jpg"},{"s":"ep79-nick-giesler","d":"2026-12-03","v":"Dentistry","n":"Dr. Nick Giesler, DDS","r":"Dentist","p":"Giesler Dental","c":"Jasper","t":"Dr. Nick Giesler, Family Dentist | Putting Off the Dentist, Nervous Patients & Dentures","u":"18:01","i":"https://topproviders.com/__l5e/assets-v1/658186cd-c4e2-43e7-95b5-e7a9f19123dc/nick-giesler-split.jpg"},{"s":"ep78-ranita-kirshon","d":"2026-11-30","v":"Aesthetics (Esthetician)","n":"Ranita Kirshon","r":"Esthetician","p":"Aesthetique Med Spa","c":"Naples","t":"Ranita Kirshon, Licensed Esthetician | Skin After 40, Menopause & Inside-Out Skin Care","u":"8:18","i":"https://topproviders.com/__l5e/assets-v1/843820e7-4c03-47b9-ac46-43637a72a95f/ranita-kirshon-split.jpg"},{"s":"ep77-audrey-forka","d":"2026-11-30","v":"Psychiatric Nurse Practitioner","n":"Dr. Audrey Forka, DNP, PMHNP-BC","r":"Psychiatric Nurse Practitioner","p":"Norkris Services","c":"Havre de Grace","t":"Dr. Audrey Forka, PMHNP | Rough Patch or Something More? Medication Worries, Teens & Your First Visit","u":"13:53","i":"https://topproviders.com/__l5e/assets-v1/03dbe8a1-a04b-42dc-a740-cee944be6854/audrey-forka-split.jpg"},{"s":"ep73-warran-grajalez","d":"2026-11-30","v":"Chiropractic","n":"Dr. Warran Grajalez, DC","r":"Chiropractor","p":"The Wellness Way Jupiter","c":"Jupiter","t":"Dr. Warran Grajalez, DC | Your First Chiropractic Visit, Tech Neck & Functional Health in Plain English","u":"15:13","i":"https://topproviders.com/__l5e/assets-v1/a253b395-30c6-41b1-b9ad-65c4a5784870/warran-grajalez-split.jpg"},{"s":"ep76-eric-hansen","d":"2026-11-30","v":"Veterinary","n":"Dr. Eric Hansen, DVM","r":"Veterinarian","p":"A Caring Vet","c":"Lindon","t":"Dr. Eric Hansen, DVM | Pet Emergencies, Hidden Pain, Dental Care & the Pet Food Myth","u":"18:36","i":"https://topproviders.com/__l5e/assets-v1/fb59b8e5-074b-483f-9ac5-ea5a42fd64ca/eric-hansen-split.jpg"},{"s":"ep72-igor-gongalskyy","d":"2026-11-20","v":"Chiropractic","n":"Dr. Igor Gongalskyy, DC","r":"Chiropractor","p":"GMG Health and Wellness","c":"Mississauga","t":"Dr. Igor Gongalskyy, DC | Desk Neck, That Cracking Sound & When NOT to See a Chiropractor","u":"14:25","i":"https://topproviders.com/__l5e/assets-v1/ecf20fe6-6e62-41a2-9e7c-e953d269b818/igor-gongalskyy-split.jpg"},{"s":"ep71-erica-bindrim","d":"2026-11-19","v":"Psychiatric Nurse Practitioner","n":"Erica Bindrim, PMHNP","r":"Psychiatric Nurse Practitioner","p":"Warrenton Mind and Body Clinic","c":"Warrenton","t":"Erica Bindrim, PMHNP | Rough Patch or Time to Get Help? Teens, Adult ADHD & Your First Visit","u":"21:15","i":"https://topproviders.com/__l5e/assets-v1/1dbf81fd-9178-45b9-9aa7-b20e846a3b0c/erica-bindrim-split.jpg"},{"s":"ep74-kristie-nguyen","d":"2026-11-19","v":"Optometry","n":"Dr. Kristie Nguyen, OD","r":"Optometrist","p":"Dr. Kristie Nguyen PLLC","c":"Winter Park","t":"Dr. Kristie Nguyen, OD | Dry Eyes, Kids' Nearsightedness & What a Good Eye Exam Includes","u":"9:58","i":"https://topproviders.com/__l5e/assets-v1/f08c1ea6-6ff7-4d90-87ea-726fc8464ebb/kristie-nguyen-split.jpg"},{"s":"ep65-kevin-keyes","d":"2026-11-19","v":"Chiropractic","n":"Dr. Kevin Keyes, DC","r":"Chiropractor","p":"Woodlands Family Chiropractic","c":"The Woodlands","t":"Dr. Kevin Keyes, DC | Choosing a Chiropractor, X-Rays, Headaches & Neck Pain","u":"17:40","i":"https://topproviders.com/__l5e/assets-v1/e1542222-4a42-41e6-afcf-9113fd755e4a/kevin-keyes-split.jpg"},{"s":"ep60-megan-lawton","d":"2026-11-18","v":"Aesthetic Nurse Injector","n":"Megan Lawton, RN","r":"Aesthetic Nurse Injector","p":"EDIT Aesthetics and Wellness","c":"Scottsdale","t":"Megan Lawton, RN | Botox vs. Filler, Natural-Looking Results & Your First Consultation","u":"14:01","i":"https://topproviders.com/__l5e/assets-v1/2eee8fd0-0db6-42a5-a77c-d81226f53e44/megan-lawton-split.jpg"},{"s":"ep70-craig-gruber","d":"2026-11-17","v":"Chiropractic","n":"Dr. Craig Gruber, DC","r":"Chiropractor","p":"Discover Integrated Health","c":"Kennesaw","t":"Dr. Craig Gruber, DC | Pain After a Car Accident, Whiplash & Your First Chiropractic Visit","u":"14:52","i":"https://topproviders.com/__l5e/assets-v1/24e53d92-48a8-49bd-9f4f-e5d32b7f3f99/craig-gruber-split.jpg"},{"s":"ep75-guerda-johnson","d":"2026-11-17","v":"Family Nurse Practitioner","n":"Guerda Johnson, APRN, FNP-C","r":"Family Nurse Practitioner","p":"Smart Choice Medical Clinic","c":"Tyler","t":"Guerda Johnson, APRN, FNP-C | Unrushed Primary Care, Hormones & Weight in Tyler, TX","u":"17:05","i":"https://topproviders.com/__l5e/assets-v1/9eeb3c54-901a-4cec-94b3-b90ba3699492/guerda-johnson-split.jpg"},{"s":"ep69-jeff-boyajian","d":"2026-11-17","v":"Chiropractic","n":"Dr. Jeff Boyajian, DC","r":"Chiropractor","p":"Seabright Family Chiropractic","c":"Capitola","t":"Dr. Jeff Boyajian, DC | Gentle Chiropractic, Your First Visit & Desk-Day Back Tips","u":"17:40","i":"https://topproviders.com/__l5e/assets-v1/1fdbc150-dd30-484e-8b8f-cb0484575a05/jeff-boyajian-split.jpg"},{"s":"ep68-marylene-vitiello","d":"2026-11-17","v":"Dentistry","n":"Dr. Marylene Vitiello, DDS","r":"Dentist","p":"Tooth Fairy World","c":"Chicago","t":"Dr. Marylene Vitiello, DDS | Your Child's First Dental Visit, Baby Teeth & Nervous Kids","u":"13:55","i":"https://topproviders.com/__l5e/assets-v1/bfcd632f-1927-477d-92b5-932ce7e13e88/marylene-vitiello-split.jpg"},{"s":"ep67-varsha-rathod","d":"2026-11-17","v":"Functional Medicine (MD)","n":"Dr. Varsha Rathod, MD","r":"Functional Medicine","p":"FAIM - Functional and Integrative Medicine","c":"Casselberry","t":"Dr. Varsha Rathod, MD | Normal Labs but Still Exhausted? Functional Medicine, Explained","u":"11:10","i":"https://topproviders.com/__l5e/assets-v1/fc6e590f-4893-48f5-b4af-ccac7cd47c43/varsha-rathod-split.jpg"},{"s":"ep61-brianna-rhue","d":"2026-11-12","v":"Optometry","n":"Dr. Brianna Rhue, OD","r":"Optometrist","p":"West Broward Eyecare Associates","c":"Tamarac","t":"Dr. Brianna Rhue, OD | Kids' Glasses, Myopia Management & What to Ask at an Eye Exam","u":"15:17","i":"https://topproviders.com/__l5e/assets-v1/5e36c244-7a62-4560-9da8-e52ddb214283/brianna-rhue-split.jpg"},{"s":"ep64-kevin-zelaya","d":"2026-11-12","v":"Chiropractic","n":"Dr. Kevin Zelaya, DC","r":"Chiropractor","p":"New Wave Chiropractic","c":"Bunnell","t":"Dr. Kevin Zelaya, DC | Gentle Chiropractic for Babies, Pregnancy & New Moms","u":"16:02","i":"https://topproviders.com/__l5e/assets-v1/c4cb805c-134d-4c20-9a4d-8232003db65c/kevin-zelaya-split.jpg"},{"s":"ep62-david-dalton","d":"2026-11-12","v":"Family Medicine","n":"Dr. David Dalton, DO","r":"Family Medicine","p":"The Country Doc Shop","c":"Cedar City","t":"Dr. David Dalton, DO | Family Medicine, Hands-On Care & When Back Pain Can't Wait","u":"9:45","i":"https://topproviders.com/__l5e/assets-v1/71cadb75-99e7-479d-acab-71fe46d413ce/david-dalton-split.jpg"},{"s":"ep50-nicole-anzalone","d":"2026-11-10","v":"Audiology","n":"Dr. Nicole Anzalone, Au.D.","r":"Audiologist","p":"Syracuse Hearing Solutions","c":"Camillus","t":"Dr. Nicole Anzalone, Audiologist | Hearing Tests, Early Signs & Ringing in Your Ears","u":"15:08","i":"https://topproviders.com/__l5e/assets-v1/86f8ee89-f836-4852-ad6e-1c455180fca1/nicole-anzalone-split.jpg"},{"s":"ep49-ryan-trevino","d":"2026-11-10","v":"Dentistry","n":"Dr. Ryan Trevino, DDS","r":"Dentist","p":"Trevino Dental Group","c":"Sugar Land","t":"Dr. Ryan Trevino, Dentist | Your First Visit, Crowns & Gentle Dental Care","u":"11:50","i":"https://topproviders.com/__l5e/assets-v1/8eecd5e2-948c-4ec5-9176-72fa879de9a3/ryan-trevino-split.jpg"},{"s":"ep39-heidi-kao","d":"2026-11-10","v":"Acupuncture","n":"Dr. Heidi Kao, DAOM, LAc","r":"Acupuncturist","p":"Integrative Wellness Center","c":"Oakland","t":"Dr. Heidi Kao, Licensed Acupuncturist | Acupuncture, Fertility & What to Expect","u":"9:44","i":"https://topproviders.com/__l5e/assets-v1/c24bef7d-b21d-4251-9619-f9bd9eb43b28/heidi-kao-split.jpg"},{"s":"ep48-bob-ross-pavlik","d":"2026-11-06","v":"Hearing Instrument Specialist","n":"Bob Pavlik & Ross Pavlik","r":"Hearing specialists","p":"Brookway Hearing Center","c":"Strongsville","t":"Bob & Ross Pavlik, Hearing Instrument Specialists | Early Signs & Protecting Your Hearing","u":"19:15","i":"https://topproviders.com/__l5e/assets-v1/b8e5dd53-b763-489a-92dd-684210e3277a/pavlik-split.jpg"},{"s":"ep46-chad-blaker","d":"2026-11-06","v":"Chiropractic","n":"Dr. Chad Blaker, DC","r":"Chiropractor","p":"Blaker Integrative Chiropractic","c":"Towson","t":"Dr. Chad Blaker, Chiropractor | Gentle Adjusting, Soft Tissue & What to Expect","u":"14:09","i":"https://topproviders.com/__l5e/assets-v1/af9db88d-c010-4b23-94f9-8eb35c39fb58/chad-blaker-split.jpg"},{"s":"ep45-jason-yoder","d":"2026-11-06","v":"Chiropractic","n":"Dr. Jason Yoder, DC","r":"Chiropractor","p":"Palmetto Chiropractic Center","c":"Lexington","t":"Dr. Jason Yoder, Chiropractor | First Visit, The Pop & When to See a Medical Doctor","u":"13:44","i":"https://topproviders.com/__l5e/assets-v1/80b04891-bd6b-4c6c-b1f4-d0a19fa3a0c4/jason-yoder-split.jpg"},{"s":"ep43-ryan-roenigk","d":"2026-11-05","v":"Physical Therapy","n":"Ryan Roenigk, PT, ATC","r":"Physical therapist","p":"Return 2 Physical Therapy","c":"Fort Worth","t":"Ryan Roenigk, Physical Therapist & Athletic Trainer | Hurt Working Out? When to Rest vs. Move","u":"20:35","i":"https://topproviders.com/__l5e/assets-v1/f94d1ba3-0e3c-489c-91b5-543e1e286ee9/ryan-roenigk-split.jpg"},{"s":"ep41-nathaniel-thise","d":"2026-11-04","v":"Muscle Activation Techniques","n":"Nathaniel Thise, MATRx","r":"Muscle Activation Techniques Specialist","p":"Muscle Activation of Arizona","c":"Scottsdale","t":"Nate Thise, Muscle Activation Techniques Specialist | Why Is That Muscle So Tight?","u":"18:59","i":"https://topproviders.com/__l5e/assets-v1/d5a77a54-cc5e-47de-95f0-c3be1e0499b7/nathaniel-thise-split-vB.jpg"},{"s":"ep40-alison-basak","d":"2026-11-04","v":"Dermatology","n":"Dr. Alison Basak, MD","r":"Dermatology","p":"Dermatology Healthcare Excellence","c":"Lakewood","t":"Dr. Alison Basak, Dermatologist & Mohs Surgeon | Which Skin Spots Are Worth a Visit?","u":"21:31","i":"https://topproviders.com/__l5e/assets-v1/4f9ffd08-2cb8-4944-8e0c-466c7945710c/alison-basak-split.jpg"},{"s":"ep37-jason-stepkovitch","d":"2026-11-02","v":"Psychiatry","n":"Dr. Jason Stepkovitch, MD","r":"Psychiatrist","p":"CNY Psychiatry","c":"Marcellus","t":"Dr. Jason Stepkovitch, Psychiatrist | When Antidepressants Haven't Helped","u":"15:54","i":"https://topproviders.com/__l5e/assets-v1/73201855-3e91-42e7-9062-c02d716a7e6c/jason-stepkovitch-split.jpg"},{"s":"ep36-dawn-white","d":"2026-10-30","v":"Family Nurse Practitioner","n":"Dawn White, CNP","r":"Family Nurse Practitioner","p":"Rooted Wellness","c":"Coshocton","t":"Dawn White, CNP | Tired, Bloated and Told Your Labs Are Normal?","u":"9:43","i":"https://topproviders.com/__l5e/assets-v1/9af26867-b480-4d61-8bce-1a709b5a161a/dawn-white-split.jpg"},{"s":"ep35-fred-woods","d":"2026-10-30","v":"Chiropractic","n":"Dr. Fred Woods, DC","r":"Chiropractor","p":"Back On Track Chiropractic","c":"Olive Branch","t":"Dr. Fred Woods, Chiropractor | Numbness in Your Feet? Disc Pain, Decompression & That Pop","u":"10:30","i":"https://topproviders.com/__l5e/assets-v1/1ccd7de1-5e93-4912-a001-5af187823bc8/fred-woods-split.jpg"},{"s":"ep34-candace-mooney","d":"2026-10-30","v":"Certified Nurse-Midwife (Med Spa)","n":"Candace Mooney, RN, CNM","r":"Certified Nurse-Midwife","p":"Elegant Aesthetics","c":"Riverside","t":"Candace Mooney, RN, CNM | Natural Results at a Med Spa: What to Ask Before You Book","u":"12:22","i":"https://topproviders.com/__l5e/assets-v1/8d31934c-ab7d-44b0-a61d-95f266c10a10/candace-mooney-split.jpg"},{"s":"ep33-marie-starling","d":"2026-10-30","v":"Functional Medicine Practitioner","n":"Dr. Marie Starling","r":"Functional Medicine Practitioner","p":"The Healing Center Denver","c":"Centennial","t":"Dr. Marie Starling, Functional Medicine Practitioner | Labs Normal But You Still Feel Awful?","u":"9:39","i":"https://topproviders.com/__l5e/assets-v1/944b67ba-7e1b-4bf8-9794-2e5d0d606565/marie-starling-split.jpg"},{"s":"ep32-blaine-guelde","d":"2026-10-30","v":"Psychiatric Nurse Practitioner","n":"Blaine Guelde, APRN","r":"Psychiatric Nurse Practitioner","p":"Integrative Health & Healing","c":"Orlando","t":"Therapist, Psychiatrist or Psych NP? When to Get Mental Health Help | Blaine Guelde, APRN","u":"15:09","i":"https://topproviders.com/__l5e/assets-v1/f45a04f8-0874-4047-b61e-58b25e356ff6/blaine-guelde-split.jpg"},{"s":"ep31-lau","d":"2026-10-29","v":"Dentistry","n":"Dr. Casey Lau, Dr. Terence Lau & Dr. Kayla Lau","r":"Dentists","p":"Mid-Valley Dental Care","c":"Northridge","t":"What to Look For in a Dentist & Why Saving Your Teeth Matters | Drs. Casey, Terence & Kayla Lau, Dentists","u":"18:35","i":"https://topproviders.com/__l5e/assets-v1/864660c5-a26b-4c94-bade-ee389b8bb297/lau-split.jpg"},{"s":"ep19-chetan-vaid","d":"2026-10-29","v":"Internal Medicine","n":"Dr. Chetan Vaid, MD","r":"Internal Medicine","p":"Greenwich Private Medicine","c":"Cos Cob","t":"How to Choose a Primary Care Doctor | Dr. Chetan Vaid, Internist","u":"14:14","i":"https://topproviders.com/__l5e/assets-v1/117d9e56-cea4-45eb-82f6-2701c229dbab/chetan-vaid-split.jpg"},{"s":"ep27-sharif-alsabbagh","d":"2026-10-29","v":"Dentistry","n":"Dr. Sharif Alsabbagh, DDS","r":"Dentist","p":"Saba Dental Centre","c":"London","t":"Scared of the Dentist? Sedation, Wisdom Teeth & Implants Explained | Dr. Sharif Alsabbagh, Dentist","u":"14:56","i":"https://topproviders.com/__l5e/assets-v1/5eca337a-8d47-47c3-9831-9e841d987636/sharif-alsabbagh-split.jpg"},{"s":"ep28-christopher-fabricius","d":"2026-10-28","v":"Naturopathic Medicine","n":"Dr. Christopher Fabricius, ND","r":"Naturopathic Doctor","p":"Living Medicine","c":"Lehi","t":"Why a First Visit With This Naturopathic Doctor Takes Six Hours | Dr. Christopher Fabricius, ND","u":"11:42","i":"https://topproviders.com/__l5e/assets-v1/d0c0a57c-8b62-4f4c-ad87-e3284a955663/christopher-fabricius-split.jpg"},{"s":"ep30-laura-cayce","d":"2026-10-27","v":"Chiropractic","n":"Dr. Laura Cayce, DC","r":"Chiropractor","p":"Pillar Health Co.","c":"Champaign","t":"How to Choose a Chiropractor | Dr. Laura Cayce, D.C.","u":"12:51","i":"https://topproviders.com/__l5e/assets-v1/3203b7d1-7aca-4df5-9851-3bffb97ce702/laura-cayce-split.jpg"},{"s":"ep29-sandra-bouzaglou","d":"2026-10-26","v":"Plastic Surgery","n":"Dr. Sandra Bouzaglou, MD, FACS","r":"Plastic Surgeon","p":"The Center for Plastic Surgery and Med Spa","c":"Lexington","t":"How to Choose a Plastic Surgeon & What Awake Surgery Is Really Like | Sandra Bouzaglou, MD, FACS","u":"11:06","i":"https://topproviders.com/__l5e/assets-v1/f88c76c8-647c-4b3e-846d-08119d062547/sandra-bouzaglou-split.jpg"},{"s":"ep20-kirpal-singh","d":"2026-10-23","v":"General Surgery","n":"Dr. Kirpal Singh, MD, FACS","r":"General Surgeon","p":"North Indy Surgical","c":"Indianapolis","t":"Hernias, Gallbladder Attacks & Robotic Surgery: When to See a Surgeon | Kirpal Singh, MD, FACS","u":"11:21","i":"https://topproviders.com/__l5e/assets-v1/852f76e3-6c78-4036-93b9-6e6a54429831/kirpal-singh-split.jpg"},{"s":"ep22-julia-buchkina","d":"2026-10-23","v":"Functional Medicine (MD)","n":"Dr. Julia Buchkina, MD, MPH","r":"Functional Medicine","p":"Upstream Functional Medicine","c":"Iowa City","t":"What Functional Medicine Really Is & What Happens at Your First Visit","u":"16:16","i":"https://topproviders.com/__l5e/assets-v1/c898f946-0fee-48a1-8ee6-95fa518b376b/julia-buchkina-split.jpg"},{"s":"ep08-matt-bindewald","d":"2026-10-23","v":"Plastic Surgery","n":"Dr. Matt Bindewald, MD, FACS","r":"Plastic Surgeon","p":"San Antonio Plastic Surgery Center","c":"San Antonio","t":"Loose Skin After Weight Loss, Tummy Tuck vs. Panniculectomy & Implant Myths | Dr. Matt Bindewald, MD, FACS","u":"17:52","i":"https://topproviders.com/__l5e/assets-v1/e15dd204-fed5-4cfa-9981-13890081a1e3/matt-bindewald-split.jpg"},{"s":"ep18-luciana-andrus","d":"2026-10-23","v":"Massage Therapy","n":"Luciana Andrus, LMT","r":"Massage Therapist","p":"Just For You Bodywork & Massage","c":"San Francisco","t":"Lymphatic Drainage After Surgery: Warning Signs, Healing Timelines & What Your First Session Is Like","u":"9:31","i":"https://topproviders.com/__l5e/assets-v1/35e01445-89ec-4f40-a048-5160d8907cfd/ep18-thumb.jpg"},{"s":"ep17-sonya-johnson","d":"2026-10-21","v":"Dermatology","n":"Dr. Sonya Campbell Johnson, MD","r":"Dermatology","p":"Dermatology Associates, PC","c":"Indianapolis","t":"What to Look for in a Dermatologist: Dark Spots, Hair Loss & Adult Acne","u":"13:43","i":"https://topproviders.com/__l5e/assets-v1/9ad6f237-bdce-48ea-a10c-1bc62babb3cb/ep17-thumb.jpg"},{"s":"ep16-eric-pifer","d":"2026-10-19","v":"Internal Medicine","n":"Dr. Eric Pifer, MD","r":"Internal Medicine","p":"LifeLab Concierge Medicine","c":"San Francisco","t":"What to Look for in a Doctor After 65, Staying Strong & Sleeping Better","u":"12:55","i":"https://topproviders.com/__l5e/assets-v1/384d3899-9a26-4ebc-9d8a-0e7fc755954a/ep16-thumb.jpg"},{"s":"ep07-john-moore","d":"2026-10-19","v":"Chiropractic","n":"Dr. John Moore, DC","r":"Chiropractor","p":"AmeriHealth Chiropractic & Wellness","c":"Lewis Center","t":"Tech Neck, Car Accidents & What Your Feet Have to Do With Back Pain","u":"16:20","i":"https://topproviders.com/__l5e/assets-v1/184f9506-5dc9-4dec-81e2-831e9c5505fe/ep07-thumb.jpg"},{"s":"ep15-edward-neill","d":"2026-10-19","v":"Chiropractic","n":"Dr. Edward Neill, DC","r":"Chiropractor","p":"Texas Body Clinic","c":"Carrollton","t":"What to Look for in a Chiropractor, Desk Posture & Dry Needling","u":"15:40","i":"https://topproviders.com/__l5e/assets-v1/876d3eb5-e749-466f-a0d7-99cb0b97fcfa/ep15-split.jpg"},{"s":"ep13-john-reinisch","d":"2026-10-19","v":"Plastic Surgery","n":"Dr. John Reinisch, MD","r":"Plastic Surgeon","p":"Reinisch Plastic Surgery","c":"Beverly Hills","t":"Microtia & Ear Reconstruction: What Parents Should Know","u":"12:44","i":"https://topproviders.com/__l5e/assets-v1/92378f57-9bb8-4d73-9bcb-cf8b63424c6c/ep13-split.jpg"},{"s":"ep12-shirley-gutkowski","d":"2026-10-16","v":"Myofunctional Therapy","n":"Shirley Gutkowski, RDH","r":"Myofunctional Therapist","p":"Primal Air","c":"Sun Prairie","t":"Mouth Breathing, Snoring & Thumb-Sucking: What Parents Should Know","u":"14:14","i":"https://topproviders.com/__l5e/assets-v1/b13364d9-a4cf-4281-8a2c-132fde6e6756/ep12-split.jpg"},{"s":"ep11-melissa-muller","d":"2026-10-16","v":"Aesthetics (Esthetician)","n":"Melissa Muller","r":"Esthetician","p":"Mirrored Image Beauty & Wellness","c":"Oconomowoc","t":"What to Know Before Laser Hair Removal & One Habit for Better Skin","u":"8:59","i":"https://topproviders.com/__l5e/assets-v1/96336ccf-1ecf-41f4-820c-55e83e322cab/ep11-split.jpg"},{"s":"ep10-clark-beck","d":"2026-10-15","v":"Physical Therapy","n":"Dr. Clark Beck, PT, DPT","r":"Physical therapist","p":"To The Point Physical Therapy","c":"Centerville","t":"Stuck Neck, Back Pain & Dry Needling: What a Physical Therapist Wants You to Know","u":"12:34","i":"https://topproviders.com/__l5e/assets-v1/0e0cf60e-e4af-490f-8bfc-cd68f5457ab1/ep10-split.jpg"},{"s":"ep02-erin-sweeney","d":"2026-10-15","v":"Dentistry","n":"Dr. Erin Sweeney, DDS","r":"Dentist","p":"Erin Sweeney DDS","c":"Williamsville","t":"Scared of the Dentist? What to Look For & How to Fix a Chipped Tooth","u":"13:21","i":"https://topproviders.com/__l5e/assets-v1/25bc87d5-f9cb-4410-bec1-d6ea5a51574d/ep02-split.jpg"},{"s":"09-feel-fine-after-a-fender-bender","d":"2026-10-14","v":"Chiropractic","n":"Dr. Kent Choi, DC","r":"Chiropractor","p":"Cerritos Chiropractic","c":"Cerritos","t":"Feel Fine After a Fender-Bender? What to Know Before You See a Chiropractor","u":"11:34","i":"https://topproviders.com/__l5e/assets-v1/bf7c5d94-d512-434b-93d9-8cfd6c77836c/ep09-split.jpg"},{"s":"06-should-you-use-q-tips","d":"2026-10-14","v":"Hearing Instrument Specialist","n":"Tony Johns","r":"Hearing instrument specialist","p":"Boise Hears","c":"Meridian","t":"Should You Use Q-Tips? Earwax, Hearing Checks & Hearing Protection","u":"15:19","i":"https://topproviders.com/__l5e/assets-v1/d7e00317-d6ad-422b-a228-991edd084b9e/ep06-split.jpg"},{"s":"05-are-your-running-shoes-the-wrong-size","d":"2026-10-12","v":"Podiatry","n":"Dr. Howard Robins, DPM","r":"Podiatrist","p":"Dr. Howard Robins, DPM","c":"New York","t":"Are Your Running Shoes the Wrong Size?","u":"7:03","i":"https://topproviders.com/__l5e/assets-v1/d2094c0b-717c-40e7-9b58-270b97eaa1d6/ep05-split.jpg"},{"s":"04-when-a-headache-needs-a-doctor","d":"2026-10-12","v":"Neurology","n":"Dr. Maria Choy, MD","r":"Neurologist","p":"Central Jersey Neurological Institute","c":"Matawan","t":"When a Headache Needs a Doctor","u":"16:16","i":"https://topproviders.com/__l5e/assets-v1/6e32122e-a301-47b2-b8eb-1e208b1dda76/ep04-split.jpg"},{"s":"03-what-a-good-chiropractor-actually-checks","d":"2026-10-12","v":"Chiropractic","n":"Dr. Joseph Wilson, DC","r":"Chiropractor","p":"Heritage Chiropractic Center","c":"Las Cruces","t":"What a Good Chiropractor Actually Checks","u":"10:41","i":"https://topproviders.com/__l5e/assets-v1/1a0a0142-219c-4647-97e5-edabe48144f1/ep03-split.jpg"},{"s":"01-how-to-choose-a-vet-you-can-trust","d":"2026-10-07","v":"Veterinary","n":"Dr. Mariliz Hernandez, DVM","r":"Veterinarian","p":"Bellerose Animal Hospital","c":"Queens","t":"How to Choose a Vet You Can Trust","u":"7:54","i":"https://topproviders.com/__l5e/assets-v1/53335161-4552-4aa7-a407-56433f2ba3fd/ep01-split.jpg"}];
 var DOC_PULLED = "2026-12-04";
 var DOC_PICKS = {"Acupuncture":"ep39-heidi-kao","Aesthetic Nurse Injector":"ep60-megan-lawton","Aesthetics (Esthetician)":"ep78-ranita-kirshon","Audiology":"ep50-nicole-anzalone","Certified Nurse-Midwife (Med Spa)":"ep34-candace-mooney","Chiropractic":"ep73-warran-grajalez","Clinical Nutrition":"ep81-ana-primera-lloyd","Dentistry":"ep79-nick-giesler","Dermatology":"ep40-alison-basak","Family Medicine":"ep62-david-dalton","Family Nurse Practitioner":"ep75-guerda-johnson","Functional Medicine (MD)":"ep67-varsha-rathod","Functional Medicine Practitioner":"ep33-marie-starling","General Surgery":"ep20-kirpal-singh","Hearing Instrument Specialist":"ep48-bob-ross-pavlik","Internal Medicine":"ep19-chetan-vaid","Massage Therapy":"ep18-luciana-andrus","Muscle Activation Techniques":"ep41-nathaniel-thise","Myofunctional Therapy":"ep12-shirley-gutkowski","Naturopathic Medicine":"ep80-martin-opoku-gyamfi","Neurology":"04-when-a-headache-needs-a-doctor","Optometry":"ep74-kristie-nguyen","Physical Therapy":"ep43-ryan-roenigk","Plastic Surgery":"ep29-sandra-bouzaglou","Podiatry":"05-are-your-running-shoes-the-wrong-size","Psychiatric Nurse Practitioner":"ep77-audrey-forka","Psychiatry":"ep37-jason-stepkovitch","Veterinary":"ep76-eric-hansen"};
-var DOC_CLAIMED = {"Chiropractic":17,"Dentistry":6};
-var BASE = "https://topproviders.com/podcast/";
-var MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-
-var EPS = FALLBACK, live = false, fetchedAt = null;
-var state = {q:"", vert:"all", month:"all", sort:"newest", status:"all"};
+var BASE="https://topproviders.com/podcast/", SITE="https://topproviders.com";
+var MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+var KNOWN=Object.keys(DOC_PICKS).sort(function(a,b){return a.localeCompare(b);});
+var EPS=FALLBACK, live=false, fetchedAt=null;
+var DEF={q:"",v:[],sort:"vertical",view:"grouped",m:"all",s:"all"};
+var st=JSON.parse(JSON.stringify(DEF));
 
 function $(id){return document.getElementById(id);}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function fmt(iso){var p=iso.split("-");return MON[+p[1]-1]+" "+(+p[2])+", "+p[0];}
 function monthLabel(k){var p=k.split("-");return MON[+p[1]-1]+" "+p[0];}
 function plain(n){return n.replace(/^Drs?\.\s+/,"");}
-function link(e,text){return '<a href="'+BASE+encodeURIComponent(e.s)+'" target="_blank" rel="noopener">'+esc(text)+'</a>';}
+function hue(v){var i=KNOWN.indexOf(v);if(i<0){var h=0;for(var k=0;k<v.length;k++)h=(h*31+v.charCodeAt(k))>>>0;i=h%97+KNOWN.length;}return Math.round((i*137.508+18)%360);}
+function initials(n){var w=plain(n).replace(/[^A-Za-z& \-]/g,"").split(/[\s&]+/).filter(Boolean);return ((w[0]||"?")[0]+(w.length>1?w[w.length-1][0]:"")).toUpperCase();}
+function epUrl(e){return BASE+encodeURIComponent(e.s);}
+function imgUrl(e){var i=e.i||"";if(!i)return "";return i.charAt(0)==="/"?SITE+i:i;}
 function isPick(e){return DOC_PICKS[e.v]===e.s;}
 function isNew(e){return e.d>DOC_PULLED||!(e.v in DOC_PICKS);}
-function statusTag(e){return isNew(e)?'<span class="tag new">New since doc</span>':(isPick(e)?'<span class="tag">In doc</span>':'');}
-function cmpDateDesc(a,b){return a.d<b.d?1:(a.d>b.d?-1:0);}
+function byDateDesc(a,b){return a.d<b.d?1:(a.d>b.d?-1:0);}
+function byName(a,b){return plain(a.n).localeCompare(plain(b.n));}
 
-function render(){
-  var counts={}, latest={}, bySlug={}, verts={}, months={};
-  EPS.forEach(function(e){counts[e.v]=(counts[e.v]||0)+1;if(!latest[e.v]||e.d>latest[e.v].d)latest[e.v]=e;bySlug[e.s]=e;verts[e.v]=1;months[e.d.slice(0,7)]=1;});
-  Object.keys(DOC_PICKS).forEach(function(v){verts[v]=1;});
+var ICON={
+ play:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
+ star:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5.2 4.8 1.4 7L12 17.8 5.8 21.2l1.4-7L2 9.4l7-.9z"/></svg>',
+ pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>'
+};
+
+/* ---------- URL state ---------- */
+function readURL(){
+  var p=new URLSearchParams(location.search);
+  st.q=p.get("q")||"";
+  st.v=p.getAll("v").filter(Boolean);
+  var so=p.get("sort");st.sort=["vertical","newest","name"].indexOf(so)>=0?so:DEF.sort;
+  var vw=p.get("view");st.view=["grouped","grid","featured"].indexOf(vw)>=0?vw:DEF.view;
+  st.m=p.get("m")||"all";
+  var s=p.get("s");st.s=["all","doc","new","notdoc"].indexOf(s)>=0?s:"all";
+}
+function writeURL(){
+  var p=new URLSearchParams();
+  if(st.q)p.set("q",st.q);
+  st.v.forEach(function(v){p.append("v",v);});
+  if(st.sort!==DEF.sort)p.set("sort",st.sort);
+  if(st.view!==DEF.view)p.set("view",st.view);
+  if(st.m!=="all")p.set("m",st.m);
+  if(st.s!=="all")p.set("s",st.s);
+  var qs=p.toString();
+  try{history.replaceState(null,"",location.pathname+(qs?"?"+qs:"")+location.hash);}catch(e){}
+}
+
+/* ---------- derived data ---------- */
+var D={};
+function derive(){
+  var counts={},latest={},by={},months={},verts={};
+  EPS.forEach(function(e){counts[e.v]=(counts[e.v]||0)+1;if(!latest[e.v]||e.d>latest[e.v].d)latest[e.v]=e;by[e.s]=e;months[e.d.slice(0,7)]=1;verts[e.v]=1;});
   var vlist=Object.keys(verts).sort(function(a,b){return a.localeCompare(b);});
+  var featured={};
+  vlist.forEach(function(v){var p=DOC_PICKS[v]&&by[DOC_PICKS[v]];featured[v]=p||latest[v];});
+  D={counts:counts,latest:latest,by:by,months:Object.keys(months).sort().reverse(),vlist:vlist,featured:featured};
+}
+
+/* ---------- static chrome ---------- */
+function buildChrome(){
   var newest=EPS.reduce(function(a,e){return e.d>a?e.d:a;},"0000-00-00");
   var newestN=EPS.filter(function(e){return e.d===newest;}).length;
   var newCount=EPS.filter(isNew).length;
-
   $("stats").innerHTML=
    '<div class="stat"><b>'+EPS.length+'</b><span>Episodes</span></div>'+
-   '<div class="stat"><b>'+vlist.length+'</b><span>Verticals</span></div>'+
-   '<div class="stat"><b>'+esc(fmt(newest))+'</b><span>Newest episode ('+newestN+(newestN===1?' episode':' episodes')+')</span></div>'+
-   '<div class="stat"><b>'+newCount+'</b><span>New since doc (after '+esc(fmt(DOC_PULLED))+')</span></div>';
-  $("callout").innerHTML=newCount===0
-    ? '<div class="note">Nothing new since the doc: the latest episode in every vertical is still its reference provider.</div>'
-    : '<div class="note warn"><b>'+newCount+(newCount===1?' episode is':' episodes are')+' new since the doc.</b> Use the "New since doc" filter below to see '+(newCount===1?'it':'them')+'.</div>';
-  $("status").textContent=live
-    ? "Episode list from topproviders.com, last changed "+new Date(fetchedAt).toLocaleString([], {dateStyle:"medium",timeStyle:"short"})+". Checked for new episodes every hour."
-    : "Showing the saved list from Dec 9, 2026. The latest list could not be loaded just now, so very new episodes may be missing.";
-
-  var rows=vlist.map(function(v){
-    var pick=DOC_PICKS[v]?bySlug[DOC_PICKS[v]]:null, lt=latest[v], shown=pick||lt, st;
-    if(!shown) return "";
-    if(!pick) st='<span class="tag new">New vertical</span>';
-    else if(lt&&lt.d>pick.d) st='<span class="tag new">Newer: '+esc(plain(lt.n))+', '+esc(fmt(lt.d))+'</span>';
-    else st='<span class="sub">Matches the doc</span>';
-    return '<tr><td data-l="Vertical"><b>'+esc(v)+'</b></td><td data-l="Provider">'+link(shown,shown.n)+'</td><td data-l="Practice">'+esc([shown.p,shown.c].filter(Boolean).join(", "))+'</td><td data-l="Recorded">'+esc(fmt(shown.d))+'</td><td class="num" data-l="Episodes">'+(counts[v]||0)+'</td><td data-l="Status">'+st+'</td></tr>';
-  }).join("");
-  document.querySelector("#doc tbody").innerHTML=rows;
-  var mism=Object.keys(DOC_CLAIMED).filter(function(v){return (counts[v]||0)!==DOC_CLAIMED[v];});
-  $("docnote").textContent=mism.length?("The original doc's headings say "+mism.map(function(v){return v+" has "+DOC_CLAIMED[v]+" episodes";}).join(" and ")+", but the site lists "+mism.map(function(v){return (counts[v]||0)+" for "+v;}).join(" and ")+"."):"";
-
-  var vs=$("vert"), cur=state.vert;
-  vs.innerHTML='<option value="all">All verticals</option>'+vlist.map(function(v){return '<option value="'+esc(v)+'">'+esc(v)+' ('+(counts[v]||0)+')</option>';}).join("");
-  vs.value=vlist.indexOf(cur)>=0?cur:"all"; state.vert=vs.value;
-  var mkeys=Object.keys(months).sort().reverse(), ms=$("month"), mcur=state.month;
-  ms.innerHTML='<option value="all">All dates</option>'+mkeys.map(function(m){return '<option value="'+m+'">'+esc(monthLabel(m))+'</option>';}).join("");
-  ms.value=mkeys.indexOf(mcur)>=0?mcur:"all"; state.month=ms.value;
-  $("seg").innerHTML=[["all","All"],["doc","In doc"],["new","New since doc"],["notdoc","Not in doc"]].map(function(o){return '<button type="button" data-s="'+o[0]+'" class="'+(state.status===o[0]?'on':'')+'">'+o[1]+'</button>';}).join("");
-  renderList();
+   '<div class="stat"><b>'+D.vlist.length+'</b><span>Verticals</span></div>'+
+   '<div class="stat"><b>'+esc(fmt(newest))+'</b><span>Newest episode'+(newestN>1?' ('+newestN+' that day)':'')+'</span></div>'+
+   '<div class="stat'+(newCount?' hot':'')+'"><b>'+newCount+'</b><span>New since doc (after '+esc(fmt(DOC_PULLED))+')</span></div>';
+  $("status").innerHTML=live
+   ? '<span class="dot"></span>Episode list from topproviders.com, last changed '+esc(new Date(fetchedAt).toLocaleString([],{dateStyle:"medium",timeStyle:"short"}))+'. Checked for new episodes every hour.'
+   : '<span class="dot off"></span>Showing the saved list from Dec 9, 2026. The latest list could not be loaded just now, so very new episodes may be missing.';
+  var ms=$("month");
+  ms.innerHTML='<option value="all">All dates</option>'+D.months.map(function(m){return '<option value="'+m+'">'+esc(monthLabel(m))+'</option>';}).join("");
+  if(D.months.indexOf(st.m)<0)st.m="all";
+  ms.value=st.m;
+  st.v=st.v.filter(function(v){return D.vlist.indexOf(v)>=0;});
+  renderChips();
+}
+function renderChips(){
+  var keep=$("chips").scrollLeft;
+  var h='<button type="button" class="chip all" aria-pressed="'+(st.v.length===0)+'" data-v=""><i></i>All verticals <em>'+EPS.length+'</em></button>';
+  D.vlist.forEach(function(v){
+    h+='<button type="button" class="chip" style="--h:'+hue(v)+'" aria-pressed="'+(st.v.indexOf(v)>=0)+'" data-v="'+esc(v)+'"><i></i>'+esc(v)+' <em>'+(D.counts[v]||0)+'</em></button>';
+  });
+  var c=$("chips");c.innerHTML=h;c.scrollLeft=keep;
+  var sel=c.querySelector('.chip[aria-pressed="true"]:not(.all)');
+  if(sel&&!scrolledOnce){scrolledOnce=true;c.scrollLeft=Math.max(0,sel.offsetLeft-c.offsetLeft-12);}
+}
+var scrolledOnce=false;
+function syncControls(){
+  $("q").value=st.q;$("sort").value=st.sort;$("month").value=st.m;
+  [].forEach.call($("view").querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-v")===st.view));});
+  [].forEach.call($("status-seg").querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-s")===st.s));});
 }
 
-function renderList(){
-  var words=state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  var out=EPS.filter(function(e){
-    if(state.vert!=="all"&&e.v!==state.vert)return false;
-    if(state.month!=="all"&&e.d.slice(0,7)!==state.month)return false;
-    if(state.status==="doc"&&!isPick(e))return false;
-    if(state.status==="new"&&!isNew(e))return false;
-    if(state.status==="notdoc"&&isPick(e))return false;
+/* ---------- results ---------- */
+function card(e,i,opts){
+  opts=opts||{};
+  var h=hue(e.v),img=imgUrl(e),feat=isPick(e),nw=isNew(e);
+  var flags=(nw?'<span class="flag new">New</span>':'')+(feat?'<span class="flag feat">'+ICON.star+'Featured example</span>':'');
+  var where=[e.p,e.c].filter(Boolean);
+  var newer="";
+  if(opts.showNewer){var lt=D.latest[e.v];if(lt&&lt.d>e.d)newer='<div class="newer">Newer episode: <a href="'+epUrl(lt)+'" target="_blank" rel="noopener">'+esc(plain(lt.n))+'</a>, '+esc(fmt(lt.d))+'</div>';}
+  return '<article class="card'+(feat?' feat':'')+'" style="--h:'+h+';animation-delay:'+Math.min(i,12)*30+'ms">'+
+   '<a class="thumb" href="'+epUrl(e)+'" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">'+
+    '<span class="ini">'+esc(initials(e.n))+'</span>'+
+    (img?'<img src="'+esc(img)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">':'')+
+    '<span class="play">'+ICON.play+'</span><span class="dur">'+esc(e.u)+'</span></a>'+
+   '<div class="body">'+
+    '<div class="tagrow"><button type="button" class="badge" data-vert="'+esc(e.v)+'" title="Show only '+esc(e.v)+'">'+esc(e.v)+'</button>'+flags+'</div>'+
+    '<h3>'+esc(e.n)+'</h3>'+
+    '<div class="meta">'+(e.r?'<span class="role">'+esc(e.r)+'</span>':'')+(where.length?'<span>'+ICON.pin+esc(where.join(", "))+'</span>':'')+'</div>'+
+    '<p class="title">'+esc(e.t)+'</p>'+newer+
+    '<div class="foot"><span class="date">'+esc(fmt(e.d))+'</span><a class="watch" href="'+epUrl(e)+'" target="_blank" rel="noopener" aria-label="Watch episode: '+esc(e.n)+'">Watch episode '+ICON.play+'</a></div>'+
+   '</div></article>';
+}
+
+function filtered(){
+  var words=st.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  return EPS.filter(function(e){
+    if(st.v.length&&st.v.indexOf(e.v)<0)return false;
+    if(st.m!=="all"&&e.d.slice(0,7)!==st.m)return false;
+    if(st.s==="doc"&&!isPick(e))return false;
+    if(st.s==="new"&&!isNew(e))return false;
+    if(st.s==="notdoc"&&isPick(e))return false;
     if(words.length){var hay=(e.n+" "+e.r+" "+e.p+" "+e.c+" "+e.v+" "+e.t).toLowerCase();for(var i=0;i<words.length;i++)if(hay.indexOf(words[i])<0)return false;}
     return true;
   });
-  if(state.sort==="name")out.sort(function(a,b){return plain(a.n).localeCompare(plain(b.n));});
-  else if(state.sort==="vertical")out.sort(function(a,b){return a.v.localeCompare(b.v)||cmpDateDesc(a,b);});
-  else out.sort(cmpDateDesc);
-  $("count").textContent="Showing "+out.length+" of "+EPS.length+" episodes.";
-  $("eptable").style.display=out.length?"":"none";
-  $("eps").innerHTML=out.map(function(e){
-    return '<tr><td data-l="Date">'+esc(fmt(e.d))+'</td><td data-l="Vertical">'+esc(e.v)+'</td><td data-l="Provider"><b>'+esc(e.n)+'</b></td><td data-l="Practice">'+esc([e.p,e.c].filter(Boolean).join(", "))+'</td><td data-l="Episode">'+link(e,e.t)+' <span class="sub">('+esc(e.u)+')</span></td><td data-l="Status">'+statusTag(e)+'</td></tr>';
-  }).join("");
+}
+function sortList(list){
+  var l=list.slice();
+  if(st.sort==="name")l.sort(byName);
+  else if(st.sort==="vertical")l.sort(function(a,b){return a.v.localeCompare(b.v)||byDateDesc(a,b);});
+  else l.sort(byDateDesc);
+  return l;
 }
 
-$("q").addEventListener("input",function(){state.q=this.value;renderList();});
-$("vert").addEventListener("change",function(){state.vert=this.value;renderList();});
-$("month").addEventListener("change",function(){state.month=this.value;renderList();});
-$("sort").addEventListener("change",function(){state.sort=this.value;renderList();});
-$("seg").addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;state.status=b.getAttribute("data-s");var bs=this.querySelectorAll("button");for(var i=0;i<bs.length;i++)bs[i].className=bs[i]===b?"on":"";renderList();});
+function renderResults(){
+  writeURL();
+  var list=filtered(),shown=list,html="",idx=0;
+  if(st.view==="featured"){
+    shown=list.filter(function(e){return D.featured[e.v]===e;});
+  }
+  var vcount={};shown.forEach(function(e){vcount[e.v]=1;});
+  var nv=Object.keys(vcount).length;
+  var active=st.q||st.v.length||st.m!=="all"||st.s!=="all";
+  $("count").innerHTML='<b>'+shown.length+'</b> '+(shown.length===1?'episode':'episodes')+' in <b>'+nv+'</b> '+(nv===1?'vertical':'verticals');
+  $("clear").hidden=!active;
+  if(!shown.length){
+    $("results").innerHTML='<div class="empty"><h2>No episodes match</h2><p>Try a different search or clear the filters.</p><button type="button" class="btn light" id="clear2" style="background:var(--brand2);color:#fff">Clear filters</button></div>';
+    return;
+  }
+  if(st.view==="grouped"){
+    var groups={};shown.forEach(function(e){(groups[e.v]=groups[e.v]||[]).push(e);});
+    var order=Object.keys(groups);
+    if(st.sort==="newest")order.sort(function(a,b){return byDateDesc(groups[a].slice().sort(byDateDesc)[0],groups[b].slice().sort(byDateDesc)[0])||a.localeCompare(b);});
+    else order.sort(function(a,b){return a.localeCompare(b);});
+    order.forEach(function(v){
+      var g=groups[v].slice();
+      if(st.sort==="name")g.sort(byName);else g.sort(byDateDesc);
+      var f=D.featured[v];
+      html+='<section class="group" id="g-'+hue(v)+'-'+esc(v.replace(/[^A-Za-z]/g,""))+'" style="--h:'+hue(v)+'"><div class="ghead"><span class="gdot"></span><h2>'+esc(v)+'</h2><span class="n">'+g.length+(g.length===1?' episode':' episodes')+'</span>'+(f?'<span class="gs">Featured example: '+esc(f.n)+'</span>':'')+'</div><div class="grid">'+g.map(function(e){return card(e,idx++);}).join("")+'</div></section>';
+    });
+  }else{
+    var l=sortList(shown);
+    html='<div class="grid" style="margin-top:22px">'+l.map(function(e){return card(e,idx++,{showNewer:st.view==="featured"});}).join("")+'</div>';
+  }
+  $("results").innerHTML=html;
+}
 
-render();
+/* ---------- events ---------- */
+function setChipH(){var h=$("browse").offsetHeight;document.documentElement.style.setProperty("--chipH",h+"px");}
+function update(){syncControls();renderChips();renderResults();}
+$("q").addEventListener("input",function(){st.q=this.value;renderResults();});
+$("sort").addEventListener("change",function(){st.sort=this.value;renderResults();});
+$("month").addEventListener("change",function(){st.m=this.value;renderResults();});
+$("view").addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;st.view=b.getAttribute("data-v");update();});
+$("status-seg").addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;st.s=b.getAttribute("data-s");update();});
+$("chips").addEventListener("click",function(ev){
+  var b=ev.target.closest(".chip");if(!b)return;var v=b.getAttribute("data-v");
+  if(!v)st.v=[];else{var i=st.v.indexOf(v);if(i>=0)st.v.splice(i,1);else st.v.push(v);}
+  renderChips();renderResults();
+});
+$("results").addEventListener("click",function(ev){
+  var b=ev.target.closest(".badge");
+  if(b){st.v=[b.getAttribute("data-vert")];st.view=st.view==="featured"?"grouped":st.view;update();window.scrollTo({top:$("browse").offsetTop-4,behavior:"smooth"});return;}
+  if(ev.target.id==="clear2")clearAll();
+});
+function clearAll(){st.q="";st.v=[];st.m="all";st.s="all";update();}
+$("clear").addEventListener("click",clearAll);
+$("copy").addEventListener("click",function(){
+  var b=this,url=location.href,done=function(){b.textContent="Link copied";setTimeout(function(){b.textContent="Copy link";},1800);};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(done,function(){window.prompt("Copy this link",url);});
+  else window.prompt("Copy this link",url);
+});
+$("prev").addEventListener("click",function(){$("chips").scrollBy({left:-420,behavior:"smooth"});});
+$("next").addEventListener("click",function(){$("chips").scrollBy({left:420,behavior:"smooth"});});
+window.addEventListener("resize",setChipH);
+
+function init(){derive();buildChrome();syncControls();renderResults();setChipH();}
+readURL();
+init();
+if(window.ResizeObserver)new ResizeObserver(setChipH).observe($("browse"));
 fetch("episodes.json?"+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(j){
-  if(j&&j.episodes&&j.episodes.length){EPS=j.episodes;live=true;fetchedAt=j.fetchedAt;render();}
+  if(j&&j.episodes&&j.episodes.length){EPS=j.episodes;live=true;fetchedAt=j.fetchedAt;derive();buildChrome();syncControls();renderResults();}
 }).catch(function(){});
 </script>
 </body>

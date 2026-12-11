@@ -1,7 +1,43 @@
 {
- "fetchedAt": "2026-12-09T20:08:47.173Z",
- "count": 60,
+ "fetchedAt": "2026-12-11T19:44:04.074Z",
+ "count": 63,
  "episodes": [
+  {
+   "s": "ep84-brandon-mills",
+   "d": "2026-12-11",
+   "v": "Chiropractic",
+   "n": "Dr. Brandon Mills, D.C.",
+   "r": "Chiropractor",
+   "p": "Mills Chiropractic",
+   "c": "Oklahoma City",
+   "t": "Dr. Brandon Mills, Chiropractor | First Visits, Adjustments, Car Accidents & Care Plans",
+   "u": "15:13",
+   "i": "https://topproviders.com/__l5e/assets-v1/6b37dc5d-cf32-4fdb-a76b-a4b6694f4ade/brandon-mills-split.jpg"
+  },
+  {
+   "s": "ep83-greg-shirk",
+   "d": "2026-12-11",
+   "v": "Chiropractic",
+   "n": "Dr. Greg Shirk, DC",
+   "r": "Chiropractor",
+   "p": "Acute Care Chiropractic",
+   "c": "Mason City",
+   "t": "Dr. Greg Shirk, Chiropractor | First Visits, X-Rays, Acupuncture & Gentle Adjustments",
+   "u": "13:17",
+   "i": "https://topproviders.com/__l5e/assets-v1/4b1b7645-16f1-4a18-b0b5-4a28f04d16ec/greg-shirk-split.jpg"
+  },
+  {
+   "s": "ep82-jess-sabrowsky",
+   "d": "2026-12-11",
+   "v": "Family Nurse Practitioner",
+   "n": "Dr. Jess Sabrowsky, DNP, FNP",
+   "r": "Family Nurse Practitioner",
+   "p": "Dr. Jess Empowered Wellness",
+   "c": "Northport",
+   "t": "Dr. Jess Sabrowsky, Family Nurse Practitioner | Direct Primary Care, Labs & Hormones",
+   "u": "13:33",
+   "i": "https://topproviders.com/__l5e/assets-v1/1a98e6aa-6d87-436e-b845-781c4a4be96d/jess-sabrowsky-split.jpg"
+  },
   {
    "s": "ep81-ana-primera-lloyd",
    "d": "2026-12-03",

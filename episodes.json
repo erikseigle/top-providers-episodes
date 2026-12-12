@@ -1,7 +1,43 @@
 {
- "fetchedAt": "2026-12-11T19:44:04.074Z",
- "count": 63,
+ "fetchedAt": "2026-12-12T10:35:04.762Z",
+ "count": 66,
  "episodes": [
+  {
+   "s": "ep87-caitlin-giesler",
+   "d": "2026-12-11",
+   "v": "Cardiologist",
+   "n": "Dr. Caitlin Giesler, MD",
+   "r": "Cardiologist",
+   "p": "The Heart Center for Women",
+   "c": "Austin",
+   "t": "Dr. Caitlin Giesler, Cardiologist | Women's Heart Symptoms, Menopause & 911",
+   "u": "15:32",
+   "i": "https://topproviders.com/__l5e/assets-v1/34f9a476-1658-458c-93c4-d472fe9d4312/caitlin-giesler-split.jpg"
+  },
+  {
+   "s": "ep86-laura-johnson",
+   "d": "2026-12-11",
+   "v": "Veterinary",
+   "n": "Dr. Laura Johnson, DVM, CVA",
+   "r": "Veterinarian",
+   "p": "Santaluz Animal Care",
+   "c": "San Diego",
+   "t": "Dr. Laura Johnson, Veterinarian | Fear Free Vet Visits, Red Flags & Senior Pets",
+   "u": "16:53",
+   "i": "https://topproviders.com/__l5e/assets-v1/8ba3632d-8dc1-43d5-9a9a-f899c02e703f/laura-johnson-split.jpg"
+  },
+  {
+   "s": "ep85-kenneth-bermudez",
+   "d": "2026-12-11",
+   "v": "Plastic Surgery",
+   "n": "Dr. Kenneth Bermudez, MD",
+   "r": "Plastic Surgeon",
+   "p": "Kenneth Bermudez, MD",
+   "c": "San Francisco",
+   "t": "Dr. Kenneth Bermudez, Plastic Surgeon | Natural Results, Recovery & Loose Skin",
+   "u": "17:12",
+   "i": "https://topproviders.com/__l5e/assets-v1/3f059103-7305-47e1-8033-d478b5b4220a/kenneth-bermudez-split.jpg"
+  },
   {
    "s": "ep84-brandon-mills",
    "d": "2026-12-11",

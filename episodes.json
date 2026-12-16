@@ -1,7 +1,19 @@
 {
- "fetchedAt": "2026-12-12T10:35:04.762Z",
- "count": 66,
+ "fetchedAt": "2026-12-16T01:24:07.830Z",
+ "count": 67,
  "episodes": [
+  {
+   "s": "ep88-ketan-patel",
+   "d": "2026-12-15",
+   "v": "Dentistry",
+   "n": "Dr. Ketan Patel, DDS",
+   "r": "Dentist",
+   "p": "Concierge Dental Maryland",
+   "c": "Frederick",
+   "t": "Dr. Ketan Patel, Family Dentist | Dental Emergencies, Kids & Nervous Patients",
+   "u": "10:50",
+   "i": "https://topproviders.com/__l5e/assets-v1/d9a1171e-f6d5-4cbd-8f4c-9e768c133f13/ketan-patel-split.jpg"
+  },
   {
    "s": "ep87-caitlin-giesler",
    "d": "2026-12-11",

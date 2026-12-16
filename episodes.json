@@ -1,7 +1,19 @@
 {
- "fetchedAt": "2026-12-16T01:24:07.830Z",
- "count": 67,
+ "fetchedAt": "2026-12-16T22:14:13.644Z",
+ "count": 68,
  "episodes": [
+  {
+   "s": "ep89-spencer-freeman",
+   "d": "2026-12-16",
+   "v": "Chiropractic",
+   "n": "Dr. Spencer Freeman, DC",
+   "r": "Chiropractor",
+   "p": "Freeman Chiropractic Wellness",
+   "c": "Ithaca",
+   "t": "Dr. Spencer Freeman, Chiropractor | First Visits, Shockwave, TMJ & Desk Neck Pain",
+   "u": "14:24",
+   "i": "https://topproviders.com/__l5e/assets-v1/d70968fb-7a2e-44d9-b871-6135231fff6c/spencer-freeman-split.jpg"
+  },
   {
    "s": "ep88-ketan-patel",
    "d": "2026-12-15",
@@ -81,7 +93,7 @@
    "n": "Dr. Jess Sabrowsky, DNP, FNP",
    "r": "Family Nurse Practitioner",
    "p": "Dr. Jess Empowered Wellness",
-   "c": "Northport",
+   "c": "Northport & Woodbury",
    "t": "Dr. Jess Sabrowsky, Family Nurse Practitioner | Direct Primary Care, Labs & Hormones",
    "u": "13:33",
    "i": "https://topproviders.com/__l5e/assets-v1/1a98e6aa-6d87-436e-b845-781c4a4be96d/jess-sabrowsky-split.jpg"
@@ -117,7 +129,7 @@
    "n": "Dr. Nick Giesler, DDS",
    "r": "Dentist",
    "p": "Giesler Dental",
-   "c": "Jasper",
+   "c": "Jasper & Petersburg",
    "t": "Dr. Nick Giesler, Family Dentist | Putting Off the Dentist, Nervous Patients & Dentures",
    "u": "18:01",
    "i": "https://topproviders.com/__l5e/assets-v1/658186cd-c4e2-43e7-95b5-e7a9f19123dc/nick-giesler-split.jpg"
@@ -164,8 +176,8 @@
    "v": "Veterinary",
    "n": "Dr. Eric Hansen, DVM",
    "r": "Veterinarian",
-   "p": "A Caring Vet",
-   "c": "Lindon",
+   "p": "A Caring Vet, Lindon & Pet Medical Services",
+   "c": "Orem",
    "t": "Dr. Eric Hansen, DVM | Pet Emergencies, Hidden Pain, Dental Care & the Pet Food Myth",
    "u": "18:36",
    "i": "https://topproviders.com/__l5e/assets-v1/fb59b8e5-074b-483f-9ac5-ea5a42fd64ca/eric-hansen-split.jpg"
@@ -573,7 +585,7 @@
    "n": "Dr. Sandra Bouzaglou, MD, FACS",
    "r": "Plastic Surgeon",
    "p": "The Center for Plastic Surgery and Med Spa",
-   "c": "Lexington",
+   "c": "Lexington & Newport Beach",
    "t": "How to Choose a Plastic Surgeon & What Awake Surgery Is Really Like | Sandra Bouzaglou, MD, FACS",
    "u": "11:06",
    "i": "https://topproviders.com/__l5e/assets-v1/f88c76c8-647c-4b3e-846d-08119d062547/sandra-bouzaglou-split.jpg"
@@ -621,7 +633,7 @@
    "n": "Luciana Andrus, LMT",
    "r": "Massage Therapist",
    "p": "Just For You Bodywork & Massage",
-   "c": "San Francisco",
+   "c": "San Francisco & Mill Valley",
    "t": "Lymphatic Drainage After Surgery: Warning Signs, Healing Timelines & What Your First Session Is Like",
    "u": "9:31",
    "i": "https://topproviders.com/__l5e/assets-v1/35e01445-89ec-4f40-a048-5160d8907cfd/ep18-thumb.jpg"
@@ -632,8 +644,8 @@
    "v": "Dermatology",
    "n": "Dr. Sonya Campbell Johnson, MD",
    "r": "Dermatology",
-   "p": "Dermatology Associates, PC",
-   "c": "Indianapolis",
+   "p": "Dermatology Associates, PC, Indianapolis",
+   "c": "Batesville & Tipton",
    "t": "What to Look for in a Dermatologist: Dark Spots, Hair Loss & Adult Acne",
    "u": "13:43",
    "i": "https://topproviders.com/__l5e/assets-v1/9ad6f237-bdce-48ea-a10c-1bc62babb3cb/ep17-thumb.jpg"
@@ -741,7 +753,7 @@
    "n": "Dr. Kent Choi, DC",
    "r": "Chiropractor",
    "p": "Cerritos Chiropractic",
-   "c": "Cerritos",
+   "c": "Cerritos & Orange",
    "t": "Feel Fine After a Fender-Bender? What to Know Before You See a Chiropractor",
    "u": "11:34",
    "i": "https://topproviders.com/__l5e/assets-v1/bf7c5d94-d512-434b-93d9-8cfd6c77836c/ep09-split.jpg"

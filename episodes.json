@@ -1,7 +1,31 @@
 {
- "fetchedAt": "2026-12-17T02:33:01.539Z",
- "count": 70,
+ "fetchedAt": "2026-12-18T20:35:13.412Z",
+ "count": 72,
  "episodes": [
+  {
+   "s": "ep93-ransom-morin",
+   "d": "2026-12-18",
+   "v": "Chiropractic",
+   "n": "Dr. Ransom Morin, DC",
+   "r": "Chiropractor",
+   "p": "Vitruvian Wellness Center",
+   "c": "West Springfield",
+   "t": "Dr. Ransom Morin, Chiropractor | Understanding Your Options Before a Procedure",
+   "u": "15:33",
+   "i": "https://topproviders.com/__l5e/assets-v1/efa626fc-f823-4708-84b9-4318f33a5eb4/ransom-morin-split.jpg"
+  },
+  {
+   "s": "ep92-nevin-grushka",
+   "d": "2026-12-18",
+   "v": "Chiropractic",
+   "n": "Dr. Nevin Grushka, DC",
+   "r": "Chiropractor",
+   "p": "Grushka Chiropractic",
+   "c": "Coconut Creek",
+   "t": "Dr. Nevin Grushka, Chiropractor | Gentle Neck Adjustments Without the Crack",
+   "u": "15:40",
+   "i": "https://topproviders.com/__l5e/assets-v1/440ec5f2-3486-4a30-9cdf-85edbbc70139/nevin-grushka-split.jpg"
+  },
   {
    "s": "ep91-marie-starling",
    "d": "2026-12-16",

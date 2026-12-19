@@ -1,7 +1,31 @@
 {
- "fetchedAt": "2026-12-18T20:35:13.412Z",
- "count": 72,
+ "fetchedAt": "2026-12-19T00:37:05.325Z",
+ "count": 74,
  "episodes": [
+  {
+   "s": "ep95-barry-bartusiak",
+   "d": "2026-12-18",
+   "v": "Dentistry",
+   "n": "Dr. Barry Bartusiak, DMD",
+   "r": "Dentist",
+   "p": "Bartusiak Dental Care",
+   "c": "Washington",
+   "t": "Dr. Barry Bartusiak, DMD | Dental Fear, Tooth Pain Red Flags, and Earning Patient Trust",
+   "u": "17:41",
+   "i": "https://topproviders.com/__l5e/assets-v1/e309ce30-bb27-42ad-a6ab-d2cfee22a0a4/barry-bartusiak-split.jpg"
+  },
+  {
+   "s": "ep94-jennifer-clemente",
+   "d": "2026-12-18",
+   "v": "Clinical Nutrition",
+   "n": "Jennifer Clemente, MS, CNS, CDN",
+   "r": "Clinical Nutritionist",
+   "p": "Body Bliss Nutrition",
+   "c": "Hampton Bays",
+   "t": "Jennifer Clemente, Functional Nutritionist | Normal Labs, Constant Bloating, and Gut Health",
+   "u": "17:50",
+   "i": "https://topproviders.com/__l5e/assets-v1/5a537d13-d2c0-43dd-85a5-896b8d7dd2f4/jennifer-clemente-split.jpg"
+  },
   {
    "s": "ep93-ransom-morin",
    "d": "2026-12-18",

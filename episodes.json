@@ -1,7 +1,31 @@
 {
- "fetchedAt": "2026-12-24T18:51:12.016Z",
- "count": 78,
+ "fetchedAt": "2026-12-24T23:30:54.110Z",
+ "count": 80,
  "episodes": [
+  {
+   "s": "ep101-praveen-mambalam",
+   "d": "2026-12-24",
+   "v": "Pain Medicine Physician",
+   "n": "Dr. Praveen Mambalam, MD",
+   "r": "Pain Medicine Physician",
+   "p": "Washington Pain and Spine Specialists, Everett",
+   "c": "Tukwila & Federal Way",
+   "t": "Dr. Praveen Mambalam, MD | Back Pain, Sciatica & Pain Management",
+   "u": "23:21",
+   "i": "https://topproviders.com/__l5e/assets-v1/db7930ce-ea23-4b0e-9dcf-4640ee4e0fcd/praveen-mambalam-split.jpg"
+  },
+  {
+   "s": "ep100-jeffrey-genecov",
+   "d": "2026-12-24",
+   "v": "Orthodontist",
+   "n": "Dr. Jeffrey Genecov, DDS, MSD",
+   "r": "Orthodontist",
+   "p": "Genecov Orthodontics",
+   "c": "Dallas & Plano",
+   "t": "Dr. Jeffrey Genecov, DDS, MSD | Orthodontics, Clear Aligners & Cleft Care",
+   "u": "21:19",
+   "i": "https://topproviders.com/__l5e/assets-v1/1ec097b6-b4f2-41f4-a7c2-90e39c0f0b1a/jeffrey-genecov-split.jpg"
+  },
   {
    "s": "ep99-diana-hoppe",
    "d": "2026-12-24",
